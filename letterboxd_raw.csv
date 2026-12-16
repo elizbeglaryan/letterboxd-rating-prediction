@@ -1,0 +1,1201 @@
+slug,title,year,runtime_mins,directors,genres,countries,rating_count,review_count,average_rating
+/film/1999/,1999,1997.0,92.0,Nick Davis,"Comedy, Drama",USA,274.0,126.0,3.11
+/film/everything/,Everything,2004.0,91.0,Richard Hawkins,"Mystery, Drama",UK,,,
+/film/loft/,Loft,2005.0,115.0,Kiyoshi Kurosawa,"Horror, Mystery",Japan,3395.0,776.0,3.32
+/film/my-name-is-joe/,My Name Is Joe,1998.0,105.0,Ken Loach,Drama,"UK, Germany, Spain, France, Italy",7529.0,854.0,3.82
+/film/stein/,Stein,1991.0,108.0,Egon Günther,Drama,Germany,,,
+/film/susa/,სუსა,2010.0,75.0,Rusudan Pirveli,Drama,Georgia,,,
+/film/tess/,Tess,1979.0,172.0,Roman Polanski,"Romance, Drama","France, UK",20463.0,3360.0,3.85
+/film/tryst/,Tryst,1994.0,101.0,Peter Foldy,"Thriller, Romance",USA,,,
+/film/1981/,1981,2009.0,102.0,Ricardo Trogi,"Drama, Comedy, Romance",Canada,5955.0,793.0,3.59
+/film/attention-the-kids-are-watching/,"Attention, the Kids Are Watching",1978.0,103.0,Serge Leroy,"Drama, Thriller",France,443.0,59.0,3.4
+/film/headhunter/,Headhunter,2009.0,102.0,Rumle Hammerich,Thriller,Denmark,507.0,37.0,3.38
+/film/hickey-boggs/,Hickey & Boggs,1972.0,111.0,Robert Culp,"Action, Thriller, Crime, Mystery, Drama",USA,2027.0,496.0,3.42
+/film/missing-victor-pellerin/,Missing Victor Pellerin,2006.0,102.0,Sophie Deraspe,,Canada,,,
+/film/the-messengers/,The Messengers,2007.0,90.0,"Danny Pang Phat, Oxide Pang Chun","Horror, Thriller, Mystery",USA,23595.0,3090.0,2.46
+/film/2424/,2424,2002.0,105.0,Lee Yeon-woo,Comedy,,,,
+/film/300/,300,2006.0,117.0,Zack Snyder,"Action, War, Adventure",USA,696811.0,58116.0,3.45
+/film/commissioner/,Commissioner,1994.0,170.0,Shaji Kailas,"Thriller, Crime",India,542.0,37.0,3.43
+/film/ghostkeeper/,Ghostkeeper,1981.0,87.0,Jim Makichuk,"Thriller, Horror",Canada,3474.0,1277.0,2.75
+/film/the-accidental-husband/,The Accidental Husband,2008.0,90.0,Griffin Dunne,"Romance, Comedy",USA,16078.0,4226.0,2.67
+/film/1916/,1916,2016.0,249.0,"Pat Collins, Ruán Magan",Documentary,"Ireland, USA",,,
+/film/1977/,1977,2009.0,,G. N. Dinesh Kumar,Action,,,,
+/film/amazones/,Amazones,2004.0,100.0,Esmé Lammers,"Action, Crime, Comedy",Netherlands,253.0,60.0,3.23
+/film/beyond-dreams/,Beyond Dreams,2017.0,90.0,Rojda Sekersöz,Drama,Sweden,619.0,76.0,3.46
+/film/dans-une-galaxie-pres-de-chez-vous-le-film/,In a Galaxy Near You,2004.0,109.0,Claude Desrosiers,"Family, Action, Comedy, Science Fiction",Canada,1580.0,240.0,3.46
+/film/jana/,Jana,2004.0,157.0,Shaji Kailas,Drama,India,345.0,23.0,2.75
+/film/rapid-fire/,Rapid Fire,1992.0,95.0,Dwight H. Little,"Crime, Drama, Action, Thriller",USA,6235.0,1392.0,3.23
+/film/the-greater-good/,The Greater Good,2011.0,84.0,"Chris Pilaro, Kendall Nelson","Documentary, Drama",USA,,,
+/film/1789/,1789,1974.0,151.0,Ariane Mnouchkine,"History, Documentary, Drama",France,,,
+/film/475/,475,2013.0,63.0,Nadir Bouhmouch,Documentary,Morocco,,,
+/film/alive/,Alive,1993.0,127.0,Frank Marshall,"History, Adventure, Drama",USA,50094.0,6052.0,3.36
+/film/ayya/,Ayya,2005.0,169.0,Hari,"Drama, Romance",India,945.0,70.0,3.22
+/film/bound-by-lies/,Bound by Lies,2005.0,90.0,Valerie Landsburg,"Crime, Drama, Thriller",USA,,,
+/film/caravaggio/,Caravaggio,1986.0,93.0,Derek Jarman,"History, Romance, Drama",UK,29795.0,9061.0,3.55
+/film/dead-space/,Dead Space,1991.0,72.0,Fred Gallo,"Horror, Science Fiction",USA,2954.0,1146.0,2.29
+/film/platon/,Platon,2008.0,90.0,Vardan Hakobyan,"Drama, Comedy",Russia,212.0,12.0,3.0
+/film/resurrect-dead-the-mystery-of-the-toynbee-tiles/,Resurrect Dead: The Mystery of the Toynbee Tiles,2011.0,86.0,Jon Foy,Documentary,USA,2250.0,406.0,3.7
+/film/romero/,Romero,1989.0,105.0,John Duigan,"Drama, History",USA,2409.0,648.0,3.26
+/film/royal-children-2003/,Royal Children,2003.0,84.0,Isabel Kleefeld,"TV Movie, Drama, Romance",Germany,,,
+/film/sea-of-dreams/,Sea of Dreams,2006.0,99.0,José Pepe Bojórquez,"Drama, Mystery, Fantasy",,,,
+/film/simon/,Simon,2004.0,117.0,Nikolaj Cederholm,"Drama, Comedy",,,,
+/film/the-antidote/,The Antidote,2005.0,107.0,Vincent de Brus,Comedy,France,1212.0,85.0,2.81
+/film/tropic-thunder/,Tropic Thunder,2008.0,107.0,Ben Stiller,"War, Adventure, Comedy, Action","USA, UK, Germany",865152.0,146190.0,3.65
+/film/augustin/,Augustin,1995.0,61.0,Anne Fontaine,Comedy,France,,,
+/film/icarus/,Icarus,2010.0,88.0,Dolph Lundgren,"Action, Thriller, Drama","USA, Canada",709.0,107.0,2.85
+/film/kroll/,Kroll,1991.0,101.0,Władysław Pasikowski,"Action, Drama",Poland,1017.0,148.0,3.38
+/film/soul-man/,Soul Man,1986.0,104.0,Steve Miner,Comedy,USA,7292.0,1685.0,2.32
+/film/the-motorcycle-diaries/,The Motorcycle Diaries,2004.0,126.0,Walter Salles,Drama,"Argentina, France, UK, USA",111387.0,21639.0,4.01
+/film/universal-groove/,Universal Groove,2024.0,70.0,François Garcia,"Drama, History",Canada,,,
+/film/winter-break/,Winter Break,2003.0,92.0,Marni Banack,"Comedy, Drama",USA,414.0,93.0,2.93
+/film/1983/,1983,2014.0,134.0,Abrid Shine,Drama,India,4400.0,211.0,3.62
+/film/monique/,Monique,2002.0,92.0,Valérie Guignabodet,"Comedy, Drama",France,358.0,19.0,3.19
+/film/mutants/,Mutants,2008.0,83.0,Amir Valinia,"Science Fiction, Horror, Action",USA,,,
+/film/nothing-1998/,Nothing,1998.0,80.0,Dorota Kędzierzawska,Drama,Poland,222.0,43.0,3.49
+/film/percy/,Percy,1971.0,103.0,Ralph Thomas,Comedy,UK,320.0,89.0,3.06
+/film/3022/,3022,2019.0,90.0,John Suits,Science Fiction,USA,2260.0,536.0,2.3
+/film/al-neil-a-portrait/,Al Neil: A Portrait,1979.0,40.0,David Rimmer,Documentary,Canada,,,
+/film/mack-the-knife-brechts-threepenny-film/,Mack the Knife - Brecht's Threepenny Film,2018.0,130.0,Joachim Lang,"Comedy, Drama, Fantasy","Belgium, Germany",1042.0,96.0,3.33
+/film/robuste/,Robust,2021.0,95.0,Constance Meyer,Drama,"Belgium, France",669.0,98.0,3.13
+/film/1888/,1888,2023.0,115.0,Sourabh Shukla,"Thriller, Action, Crime, Drama",India,,,
+/film/days/,Days,2001.0,90.0,Laura Muscardin,Drama,Italy,,,
+/film/best-friends-forever/,Best Friends Forever,2013.0,80.0,Brea Grant,Drama,USA,318.0,104.0,3.11
+/film/blocks/,Blocks,2010.0,15.0,Marialy Rivas,Drama,Chile,413.0,102.0,3.36
+/film/el-desertor/,El desertor,2015.0,95.0,Raúl Chamorro,Drama,Venezuela,,,
+/film/mirrors-of-time/,Mirrors of Time,1991.0,23.0,Jean-Jacques Leduc,Animation,,,,
+/film/offenders/,Offenders,2018.0,90.0,Dejan Zečević,Drama,Serbia,,,
+/film/thomas-hart-benton/,Thomas Hart Benton,1989.0,85.0,Ken Burns,Documentary,"USA, Canada",220.0,42.0,3.48
+/film/1906/,1906,2019.0,90.0,Gatis Šmits,"Crime, History, Adventure, Drama",Latvia,,,
+/film/840/,840,2024.0,180.0,Mostofa Sarwar Farooki,"Crime, Comedy, Drama",Bangladesh,,,
+/film/mome/,Momê,2020.0,98.0,Rodi Güven Yalçınkaya,"Drama, Thriller",,,,
+/film/morg/,Morg,2017.0,67.0,Tuncer Gürbüz,"Thriller, Horror",,,,
+/film/raffa/,Raffa,2023.0,180.0,Daniele Luchetti,"History, Music, Documentary",Italy,1068.0,290.0,3.63
+/film/subtraction/,Subtraction,2022.0,107.0,Mani Haghighi,"Drama, Thriller","Iran, Germany",5876.0,906.0,3.25
+/film/1/,1,2009.0,91.0,Pater Sparrow,"Thriller, Science Fiction","Hungary, Poland",242.0,60.0,3.26
+/film/10/,10,1979.0,122.0,Blake Edwards,"Comedy, Romance",USA,9985.0,1632.0,3.18
+/film/13/,13,2010.0,91.0,Gela Babluani,"Thriller, Drama",USA,11422.0,1195.0,2.73
+/film/1870/,1870,1972.0,116.0,Alfredo Giannetti,"History, Drama",Italy,,,
+/film/23/,23,1998.0,99.0,Hans-Christian Schmid,"Drama, Thriller",Germany,4930.0,550.0,3.51
+/film/3/,高レート裏麻雀列伝 むこうぶち3 裏プロ,2008.0,88.0,Shūji Kataoka,,,,,
+/film/360/,360,2011.0,110.0,Fernando Meirelles,"Drama, Romance","Austria, Brazil, France, UK, Canada, USA",5597.0,452.0,2.93
+/film/4/,4,2004.0,126.0,Ilya Khrzhanovsky,Drama,"Russia, Netherlands",1375.0,175.0,3.53
+/film/41/,41,2007.0,112.0,"Christian O'Neill, Christian de Rezendes","Documentary, Music",,,,
+/film/45/,.45,2006.0,101.0,Gary Lennon,"Drama, Thriller, Crime",USA,1638.0,261.0,2.58
+/film/500/,500!,2001.0,92.0,"Giovanni Robbiano, Lorenzo Vignolo, Matteo Zingirian",Comedy,Italy,,,
+/film/51/,51,2011.0,87.0,Jason Connery,"Science Fiction, Horror",USA,1158.0,248.0,2.21
+/film/sara/,Sara,1993.0,102.0,Dariush Mehrjui,Drama,Iran,855.0,44.0,3.24
+/film/stand-by-me/,Stand by Me,1986.0,89.0,Rob Reiner,"Adventure, Drama",USA,1441104.0,302164.0,4.2
+/film/the-cave/,The Cave,2005.0,97.0,Bruce Hunt,"Adventure, Horror, Action, Thriller","Germany, USA",29170.0,5386.0,2.32
+/film/12/,12,2007.0,159.0,Nikita Mikhalkov,"Mystery, Drama, Crime",Russia,5132.0,453.0,3.54
+/film/2002/,2002,2001.0,96.0,Wilson Yip,"Action, Comedy, Science Fiction",Hong Kong,463.0,115.0,3.23
+/film/21/,21,2008.0,123.0,Robert Luketic,"Crime, Drama","USA, UK",269568.0,28425.0,3.17
+/film/305/,305,2008.0,84.0,"David Holechek, Daniel Holechek",Comedy,USA,,,
+/film/deathtrap/,Deathtrap,1982.0,116.0,Sidney Lumet,"Thriller, Mystery, Comedy",USA,28277.0,8824.0,3.74
+/film/devour/,DeVour,2005.0,90.0,David Winkler,Horror,USA,10902.0,5070.0,2.18
+/film/elvis-gratton-2-miracle-a-memphis/,Elvis Gratton 2: Miracle à Memphis,1999.0,105.0,Pierre Falardeau,Comedy,Canada,694.0,92.0,3.24
+/film/hidalgo/,Hidalgo,2004.0,136.0,Joe Johnston,"Western, Adventure","USA, Morocco",35456.0,3509.0,3.36
+/film/snuff/,Snuff,1976.0,80.0,"Michael Findlay, Horacio Fredriksson, Simon Nuchtern",Horror,"Argentina, Canada, USA",2943.0,841.0,2.03
+/film/troublesome-night/,Troublesome Night,1997.0,98.0,"Herman Yau, Victor Tam Long-Cheong, Steve Cheng Wai-Man","Horror, Comedy",Hong Kong,307.0,69.0,3.2
+/film/152/,152,2006.0,32.0,Darryl Knickrehm,Horror,,,,
+/film/1941/,1941,1979.0,118.0,Steven Spielberg,"War, Comedy",USA,36664.0,8968.0,2.58
+/film/1960/,1960,2010.0,75.0,Gabriele Salvatores,Documentary,Italy,243.0,26.0,3.48
+/film/42/,42,2013.0,128.0,Brian Helgeland,Drama,USA,131854.0,16075.0,3.72
+/film/54/,54,1998.0,93.0,Mark Christopher,"Drama, Music",USA,20797.0,3927.0,2.9
+/film/adventures-of-arsene-lupin/,Arsène Lupin,2004.0,131.0,Jean-Paul Salomé,"Adventure, Action, Crime, Mystery, Romance","Spain, France, Italy, UK",4027.0,376.0,2.64
+/film/crazy/,Crazy,2000.0,90.0,Hans-Christian Schmid,"Drama, Comedy",Germany,3622.0,320.0,3.33
+/film/farz-aur-kanoon/,Farz Aur Kanoon,1982.0,161.0,K Raghavendra Rao,"Action, Drama",India,,,
+/film/manderlay/,Manderlay,2005.0,138.0,Lars von Trier,Drama,"Denmark, Finland, France, Germany, Netherlands, Sweden, UK, Italy",22009.0,2719.0,3.49
+/film/1921/,1921,1988.0,155.0,I V Sasi,"History, War, Action, Drama",India,,,
+/film/4321/,4.3.2.1,2010.0,117.0,"Noel Clarke, Mark Davis","Crime, Thriller, Action, Romance",UK,2732.0,335.0,2.73
+/film/62/,6'2,2005.0,147.0,V. Senthil Kumar,,India,,,
+/film/cry-freedom/,Cry Freedom,1987.0,157.0,Richard Attenborough,Drama,"UK, Zimbabwe",7318.0,1006.0,3.57
+/film/drive-he-said/,"Drive, He Said",1971.0,95.0,Jack Nicholson,"Comedy, Drama",USA,2972.0,782.0,2.84
+/film/118/,118,2019.0,120.0,K. V. Guhan,"Action, Thriller",India,1072.0,50.0,3.12
+/film/181/,181,2022.0,112.0,Mohamad Issack,Horror,,,,
+/film/1987/,1987,2014.0,105.0,Ricardo Trogi,"Comedy, Drama",Canada,5765.0,727.0,3.61
+/film/1991/,1991,2018.0,102.0,Ricardo Trogi,"Comedy, Drama",Canada,5059.0,573.0,3.45
+/film/20/,2.0,2018.0,149.0,Shankar,"Science Fiction, Action, Fantasy",India,22437.0,1401.0,2.32
+/film/365/,365,2014.0,7.0,"Greg McLeod, Myles McLeod",Animation,UK,,,
+/film/37/,37,2014.0,94.0,Randall Batinkoff,,,,,
+/film/65/,65,2023.0,92.0,"Scott Beck, Bryan Woods","Science Fiction, Action, Adventure","Canada, USA",224725.0,62866.0,2.15
+/film/85/,МУЛЬТ в кино. Выпуск №85. Мамин праздник,2018.0,45.0,,Animation,,,,
+/film/bert/,Bert,1998.0,100.0,Lluís Casasayas,Drama,,,,
+/film/meadowland/,Meadowland,2015.0,105.0,Reed Morano,Drama,USA,2382.0,387.0,3.16
+/film/piru/,Pirú,2023.0,116.0,Bismarck Rojas,"Drama, Comedy",Peru,,,
+/film/troublesome-night-7/,Troublesome Night 7,2000.0,94.0,Nam Yin,"Comedy, Horror",Hong Kong,,,
+/film/19/,19,2000.0,83.0,Kazushi Watanabe,"Crime, Drama",Japan,448.0,87.0,3.55
+/film/1942/,1942,2005.0,85.0,Kelvin Tong,"Action, Horror, War","Japan, Singapore",,,
+/film/48/,48,2010.0,93.0,Susana de Sousa Dias,Documentary,Portugal,337.0,67.0,3.58
+/film/501/,501,2008.0,14.0,Jesper Maintz,,Denmark,,,
+/film/667/,667,2017.0,75.0,"Liao Jiekai, Kirsten Tan, Jun Chong, He Shuming, Eva Tang",Drama,Singapore,,,
+/film/69/,69,2004.0,114.0,Sang-il Lee,"Comedy, Drama",Japan,452.0,86.0,3.43
+/film/76/,'76,2016.0,118.0,Izu Ojukwu,"Romance, Drama",Nigeria,326.0,82.0,3.24
+/film/88/,88,2015.0,88.0,April Mullen,"Action, Thriller",Canada,1447.0,388.0,2.7
+/film/innsi/,InnSæi,2016.0,74.0,"Hrund Gunnsteinsdottir, Kristín Ólafsdóttir",Documentary,"Denmark, Iceland, India, UK, USA",584.0,72.0,3.29
+/film/kask-dusman/,Kaşık Düşmanı,1984.0,90.0,Bilge Olgaç,"Adventure, Action, Drama",Turkey,,,
+/film/mary-shelley/,Mary Shelley,2017.0,120.0,Haifaa al-Mansour,"Romance, Drama","Ireland, Luxembourg, UK, USA",54886.0,9378.0,3.19
+/film/soft-quiet/,Soft & Quiet,2022.0,91.0,Beth de Araújo,"Horror, Thriller",USA,45197.0,15821.0,2.89
+/film/122/,122,2019.0,95.0,Yasser Al Yasseri,"Thriller, Horror",Egypt,2347.0,225.0,2.71
+/film/1972/,1972,2006.0,104.0,José Emílio Rondeau,"Music, Comedy, Romance",Brazil,,,
+/film/2018/,郑秀文2018澳门绝密派对现场演唱会,2018.0,98.0,,Music,,,,
+/film/2215/,"2,215",2018.0,90.0,Nottapon Boonprakob,Documentary,Thailand,275.0,44.0,3.34
+/film/71/,'71,2014.0,99.0,Yann Demange,"Drama, War, Thriller, Action",UK,52693.0,7509.0,3.63
+/film/7500/,7500,2019.0,94.0,Patrick Vollrath,"Thriller, Drama","Austria, Germany, USA",33375.0,5806.0,3.03
+/film/a-cinderella-christmas/,A Cinderella Christmas,2016.0,93.0,Tosca Musk,"Comedy, Romance, TV Movie",USA,2058.0,615.0,2.37
+/film/highway-star/,Highway Star,2007.0,114.0,"Kim Sang-chan, Kim Hyun-soo","Comedy, Music","Japan, South Korea",449.0,17.0,3.07
+/film/the-blue-angels/,The Blue Angels,2024.0,93.0,Paul Crowder,Documentary,USA,5342.0,2123.0,3.44
+/film/the-competition-2018/,The Competition,2018.0,105.0,Harvey Lowry,"Romance, Comedy",USA,464.0,105.0,2.62
+/film/tusuk-jelangkung-di-lubang-buaya/,Tusuk Jelangkung Di Lubang Buaya,2018.0,82.0,Erwin Arnada,Horror,Indonesia,,,
+/film/watch-out/,Watch Out,2008.0,89.0,Steve Balderson,"Comedy, Drama, Horror",USA,,,
+/film/wives-iii/,Wives III,1996.0,76.0,Anja Breien,"Comedy, Drama",Norway,,,
+/film/116/,11.6,2013.0,102.0,Philippe Godeau,"Drama, Thriller","France, Belgium",1173.0,106.0,3.06
+/film/119/,119,1994.0,115.0,Naoto Takenaka,"Comedy, Drama",Japan,,,
+/film/144/,144,2015.0,125.0,G. Manikandan,"Comedy, Drama, Romance",India,267.0,24.0,3.06
+/film/291/,29+1,2016.0,110.0,Kearen Pang,Drama,Hong Kong,518.0,104.0,3.38
+/film/308/,308,2013.0,122.0,Jose Poernomo,Horror,Indonesia,,,
+/film/esteban/,Esteban,2016.0,97.0,Jonal Cosculluela,Drama,,,,
+/film/fluidity/,Fluidity,2019.0,94.0,Linda Yellen,Drama,USA,,,
+/film/gran-turismo/,Gran Turismo,2023.0,135.0,Neill Blomkamp,Drama,USA,464462.0,104265.0,3.39
+/film/200/,200,1975.0,3.0,Vince Collins,Animation,USA,1048.0,412.0,3.32
+/film/only-mine/,Only Mine,2019.0,87.0,Michael Civille,"TV Movie, Thriller, Drama",USA,4094.0,807.0,1.89
+/film/2048/,2048,2010.0,48.0,Yaron Kaftori,"History, Drama",,,,
+/film/570/,570,2024.0,100.0,Ashraf Shishir,"Drama, History",Bangladesh,,,
+/film/superpina/,Superpina,2018.0,98.0,Jean Santos,Comedy,Brazil,,,
+/film/800/,800,2023.0,158.0,M. S. Sripathy,Drama,India,1242.0,223.0,3.26
+/film/9-bullets/,9 Bullets,2022.0,96.0,Gigi Gaston,"Action, Thriller",USA,1308.0,334.0,2.29
+/film/il-diario/,Il diario,2016.0,80.0,Paolo Sideri,,,,,
+/film/2008/,滨崎步《2008巡回演唱会》台北～最终场,2008.0,140.0,,Music,,,,
+/film/castillo/,Castillo,2024.0,128.0,Abigail Mallia,"Drama, Thriller, Crime",Malta,,,
+/film/frau/,Frau,2023.0,105.0,Lyubov Mulmenko,Drama,Russia,2118.0,505.0,3.65
+/film/ma/,Ma,2015.0,80.0,Celia Rowlson-Hall,Drama,USA,591.0,118.0,3.33
+/film/the-cold-dark/,The Cold Dark,2018.0,19.0,Mikko Löppönen,"Horror, Thriller, Science Fiction",Finland,,,
+/film/family-2001-1/,Family,2001.0,90.0,"Phie Ambo, Sami Saif",,,,,
+/film/family-first/,Family First,2018.0,87.0,Sophie Dupuis,Drama,Canada,1624.0,297.0,3.42
+/film/junction/,Junction,2012.0,91.0,Tony Glazer,Thriller,USA,,,
+/film/koma/,Koma,2004.0,88.0,Lo Chi-leung,"Drama, Mystery, Crime, Thriller",Hong Kong,625.0,118.0,3.14
+/film/slap-her-shes-french/,Slap Her... She's French,2002.0,89.0,Melanie Mayron,Comedy,"Germany, USA, UK",3869.0,1277.0,3.14
+/film/taboo/,Taboo,2024.0,96.0,Saeed Orokzai,,,,,
+/film/terror/,Terror,1978.0,84.0,Norman J. Warren,Horror,UK,2219.0,607.0,2.84
+/film/the-swindle/,The Swindle,1997.0,105.0,Claude Chabrol,"Comedy, Crime, Thriller","France, Switzerland",7272.0,1401.0,3.41
+/film/108/,108,2010.0,93.0,Renate Costa,Documentary,"Paraguay, Spain",675.0,141.0,3.73
+/film/180/,180,2011.0,134.0,Jayendra Panchapakesan,"Drama, Romance",India,793.0,73.0,3.23
+/film/2046/,2046,2004.0,128.0,Wong Kar-Wai,"Science Fiction, Drama, Romance","Germany, Hong Kong, China, France, Italy",159557.0,39101.0,4.05
+/film/313/,313,2008.0,110.0,,,,,,
+/film/448/,4.48,2014.0,88.0,Jacky Katu,Drama,France,,,
+/film/499/,499,2020.0,87.0,Rodrigo Reyes,Documentary,Mexico,1099.0,306.0,3.45
+/film/808/,808,2015.0,94.0,Alex Dunn,"Music, Documentary","Belgium, UK, USA, Japan, Finland",1132.0,187.0,3.45
+/film/977/,977,2006.0,86.0,Nikolay Khomeriki,"Drama, Science Fiction",Russia,,,
+/film/99/,99,2009.0,141.0,"Krishna D.K., Raj Nidimoru","Comedy, Crime",India,1795.0,421.0,3.5
+/film/alice/,Alice,1990.0,102.0,Woody Allen,"Romance, Fantasy, Comedy, Drama",USA,14056.0,1658.0,3.33
+/film/black-adam/,Black Adam,2022.0,125.0,Jaume Collet-Serra,"Science Fiction, Adventure, Action",USA,606343.0,106483.0,2.21
+/film/congo/,Congo,1995.0,108.0,Frank Marshall,"Science Fiction, Adventure, Action",USA,43308.0,9515.0,2.68
+/film/dale/,Dale,2007.0,99.0,Rory Karpf,Documentary,,,,
+/film/demoni-2012/,Demoni,2012.0,4.0,Theodore Ushev,"Music, Animation","Bulgaria, Canada, Germany",,,
+/film/fiore/,Fiore,2016.0,110.0,Claudio Giovannesi,Drama,Italy,1110.0,86.0,3.3
+/film/lollipop-monster/,Lollipop Monster,2011.0,90.0,Ziska Riemann,Drama,Germany,445.0,125.0,3.35
+/film/starship-troopers/,Starship Troopers,1997.0,129.0,Paul Verhoeven,"Adventure, Thriller, Action, Science Fiction",USA,365754.0,71072.0,3.85
+/film/120/,120,2008.0,114.0,"Özhan Eren, Murat Saraçoğlu","Drama, War, History",Turkey,2284.0,108.0,3.3
+/film/1900/,1900,1976.0,317.0,Bernardo Bertolucci,"History, Drama","France, Germany, Italy",23525.0,3733.0,3.86
+/film/211/,211,2018.0,86.0,York Alec Shackleton,"Thriller, Action, Crime",USA,6104.0,1668.0,1.82
+/film/706/,706,2019.0,120.0,Shravan Kumar,Thriller,India,,,
+/film/carga/,Carga,2017.0,15.0,Luís Campos,Drama,Portugal,,,
+/film/jaguar/,Jaguar,1979.0,100.0,Lino Brocka,"Action, Drama",Philippines,1042.0,429.0,3.6
+/film/liberation-day/,Liberation Day,2016.0,100.0,"Uģis Olte, Morten Traavik","Music, Documentary","Latvia, Slovenia, Norway",995.0,171.0,3.64
+/film/staff-only/,Staff Only,2019.0,85.0,Neus Ballús,Drama,"France, Spain",248.0,33.0,3.23
+/film/truck-driver/,Truck-driver,1981.0,89.0,Peter Ringgaard,"Family, Comedy",Denmark,,,
+/film/where-the-wild-things-are/,Where the Wild Things Are,2009.0,101.0,Spike Jonze,"Drama, Adventure, Fantasy","USA, Germany",247979.0,37107.0,3.57
+/film/123/,123,2002.0,126.0,K. Subash,"Romance, Comedy",India,,,
+/film/4426/,4426,2016.0,150.0,"Ahmed Shinan, Fathimath Nahula",Horror,Maldives,,,
+/film/camp/,Camp,2003.0,110.0,Todd Graff,"Drama, Comedy, Music",USA,4359.0,1400.0,3.01
+/film/crawford/,Crawford,2008.0,75.0,David Modigliani,Documentary,USA,,,
+/film/homefront/,Homefront,2013.0,100.0,Gary Fleder,"Thriller, Action",USA,78766.0,8803.0,2.87
+/film/invisibles/,Invisibles,2007.0,95.0,"Mariano Barroso, Isabel Coixet, Wim Wenders, Javier Corcuera, Fernando León de Aranoa",Documentary,Spain,,,
+/film/no-matter-how-much-my-mom-hates-me/,No Matter How Much My Mom Hates Me,2018.0,104.0,Osamu Minorikawa,"Family, Drama",Japan,,,
+/film/paris/,Paris,2008.0,130.0,Cédric Klapisch,Drama,France,7572.0,778.0,3.32
+/film/rahm/,Rahm,2016.0,104.0,Ahmed Jamal,"Drama, Thriller",Pakistan,,,
+/film/silvestre/,Silvestre,1981.0,113.0,João César Monteiro,"Drama, Fantasy",Portugal,2093.0,468.0,3.94
+/film/the-phantom-of-the-opera-at-the-royal-albert-hall/,The Phantom of the Opera at the Royal Albert Hall,2011.0,160.0,"Laurence Connor, Nick Morris","Romance, Music, Drama",UK,36867.0,13573.0,4.41
+/film/1818/,1818,1997.0,101.0,Hwa-yeong Jang,Comedy,,,,
+/film/1920/,1920,2008.0,138.0,Vikram Bhatt,Horror,India,3713.0,472.0,3.05
+/film/1922/,1922,1978.0,135.0,Nikos Koundouros,"Drama, History",Greece,,,
+/film/1944/,1944,2015.0,100.0,Elmo Nüganen,"War, Drama","Estonia, Finland",2750.0,378.0,3.43
+/film/1971/,1971,2007.0,160.0,Amrit Sagar Chopra,"Action, War, Drama",India,626.0,89.0,3.59
+/film/back-to-school/,Back to School,1986.0,96.0,Alan Metter,Comedy,USA,29872.0,5610.0,3.17
+/film/campfire-tales/,Campfire Tales,1997.0,88.0,"Matt Cooper, Martin Kunert, David Semel",Horror,USA,8671.0,2572.0,2.79
+/film/detention/,Detention,2010.0,90.0,James D.R. Hickox,"Horror, Thriller, Comedy, Action",USA,,,
+/film/inception/,Inception,2010.0,148.0,Christopher Nolan,"Action, Science Fiction, Crime","UK, USA",4692662.0,467947.0,4.24
+/film/jimi-all-is-by-my-side/,Jimi: All Is by My Side,2013.0,118.0,John Ridley,"Drama, Music","Ireland, UK, USA",4902.0,788.0,2.87
+/film/knock-knock/,Knock Knock,2008.0,92.0,Joseph Ariola,Horror,USA,421.0,72.0,2.61
+/film/the-butcher/,The Butcher,1998.0,86.0,Aurelio Grimaldi,Drama,Italy,,,
+/film/web-warriors/,Web Warriors,2008.0,49.0,Jay Dahl,Documentary,USA,,,
+/film/watch-your-back/,Watch Your Back,2015.0,88.0,Jason Furukawa,"Thriller, Drama, TV Movie",USA,,,
+/film/iii/,III,2015.0,80.0,Pavel Khvaleev,"Horror, Drama, Thriller","Russia, Germany",676.0,112.0,2.93
+/film/rabenkinder/,Rabenkinder,2005.0,90.0,Nicole Weegmann,Drama,Germany,,,
+/film/sawah/,Sawah,2019.0,86.0,Adolf El Assal,"Drama, Comedy","Belgium, Egypt, Luxembourg",230.0,35.0,3.03
+/film/sema/,Sema,2018.0,122.0,Vallikanth,"Action, Comedy",India,350.0,13.0,2.78
+/film/the-suffering/,The Suffering,2016.0,104.0,Robert Hamilton,"Mystery, Thriller, Horror",USA,264.0,56.0,2.88
+/film/aranda/,Aranda,2011.0,75.0,Anu Kuivalainen,Documentary,Finland,,,
+/film/2037/,2037,2015.0,12.0,Enric Pardo,"Comedy, Science Fiction",Spain,,,
+/film/generation-revolution/,Generation Revolution,2016.0,70.0,"Usayd Younis, Cassie Quarless",Documentary,UK,,,
+/film/pueblo/,Pueblo,1973.0,100.0,Anthony Page,"Drama, TV Movie",USA,,,
+/film/1982/,1982,2013.0,90.0,Tommy Oliver,Drama,USA,,,
+/film/all-is-true/,All Is True,2018.0,101.0,Kenneth Branagh,"Drama, History",UK,6046.0,1325.0,3.12
+/film/miles/,Miles,2016.0,90.0,Nathan Adloff,Drama,,534.0,124.0,2.98
+/film/kane/,Kane,2023.0,90.0,Blair Moore,"Thriller, Crime, Drama",Australia,,,
+/film/1969/,1969,1988.0,95.0,Ernest Thompson,"War, Drama, Romance",USA,2509.0,381.0,2.92
+/film/amigo/,Amigo,2010.0,128.0,John Sayles,"War, History, Drama","USA, Mexico",674.0,170.0,3.26
+/film/doomsday/,Doomsday,2008.0,108.0,Neil Marshall,"Science Fiction, Action, Thriller","Germany, UK, USA, South Africa",25363.0,3553.0,2.82
+/film/troll/,Troll,1986.0,83.0,John Carl Buechler,"Fantasy, Horror","Italy, USA",15956.0,4103.0,2.68
+/film/yoga/,Yoga,2009.0,97.0,Yun Jae-yeon,Horror,South Korea,649.0,142.0,2.91
+/film/8mm/,8MM,1999.0,123.0,Joel Schumacher,"Crime, Thriller, Mystery","Germany, USA",102011.0,14569.0,3.28
+/film/bloom/,Bloom,2003.0,113.0,Sean Walsh,"Romance, Drama",Ireland,255.0,83.0,3.18
+/film/maze/,Maze,2000.0,97.0,Rob Morrow,"Comedy, Drama, Romance",,,,
+/film/moses-the-lawgiver/,Moses the Lawgiver,1976.0,141.0,Gianfranco De Bosio,History,"Italy, UK",,,
+/film/1776/,1776,1972.0,141.0,Peter H. Hunt,"Drama, History",USA,8798.0,3525.0,3.57
+/film/danzon/,Danzón,1991.0,102.0,María Novaro,Drama,"Mexico, Spain",2617.0,793.0,3.65
+/film/hold-your-breath/,Hold Your Breath,2012.0,87.0,Jared Cohn,"Thriller, Horror",USA,1004.0,188.0,2.15
+/film/jarrett/,Jarrett,1973.0,73.0,Barry Shear,"TV Movie, Thriller, Drama",USA,,,
+/film/mad-max/,Mad Max,1979.0,91.0,George Miller,"Action, Science Fiction, Thriller",Australia,343841.0,61235.0,3.3
+/film/neon-nights/,Neon Nights,1981.0,87.0,Cecil Howard,"Mystery, Fantasy, Horror",,342.0,102.0,3.35
+/film/second-skin/,Second Skin,2000.0,95.0,Darrell James Roodt,"Drama, Thriller, Romance","South Africa, UK, Canada",,,
+/film/the-laundry/,The Laundry,1985.0,75.0,Håkan Alexandersson,Family,Sweden,,,
+/film/8213-gacy-house/,8213: Gacy House,2010.0,85.0,Anthony Fankhauser,"Mystery, Horror, Crime",USA,1208.0,226.0,1.98
+/film/karam/,Karam,2005.0,117.0,Sanjay F. Gupta,"Drama, Crime, Action",India,,,
+/film/moonlight/,Moonlight,2002.0,91.0,Paula van der Oest,"Thriller, Romance","Germany, Netherlands, UK, Luxembourg",,,
+/film/zenith/,Zenith,2010.0,93.0,Vladan Nikolić,"Action, Drama, Thriller, Adventure, Mystery, Science Fiction",USA,,,
+/film/1929/,1929,2009.0,120.0,William Karel,Documentary,,,,
+/film/blues-brothers-2000/,Blues Brothers 2000,1998.0,123.0,John Landis,"Comedy, Music, Action",USA,21946.0,1943.0,2.47
+/film/boni/,Boni,2009.0,148.0,Pippalla Raj,"Comedy, Adventure, Action, Romance",India,,,
+/film/bonsai/,Bonsai,2011.0,95.0,Cristián Jiménez,"Drama, Romance","Chile, Argentina, Portugal, France",880.0,223.0,3.35
+/film/callan/,Callan,1974.0,106.0,Don Sharp,Thriller,"UK, France",298.0,52.0,3.34
+/film/coronation/,Coronation,2000.0,140.0,Silvio Caiozzi,Drama,Chile,311.0,57.0,3.48
+/film/indi/,Indi,2007.0,92.0,Oleksandr Kirienko,"Drama, Romance",Ukraine,,,
+/film/martin/,Martin,1977.0,95.0,George A. Romero,Horror,USA,43183.0,12200.0,3.7
+/film/the-lincoln-lawyer/,The Lincoln Lawyer,2011.0,119.0,Brad Furman,"Thriller, Crime, Drama",USA,160432.0,20263.0,3.6
+/film/vanity-fair/,Vanity Fair,2004.0,141.0,Mira Nair,"Drama, Romance","UK, USA",10169.0,1109.0,2.91
+/film/vayal/,Vayal,1981.0,105.0,Antony Eastman,Drama,India,,,
+/film/1911/,1911,2011.0,99.0,"Zhang Li, Jackie Chan, Tang Guoqiang, Tao Hai","Drama, Adventure, Action, History, War","China, Hong Kong, Taiwan",2241.0,320.0,2.74
+/film/1964/,1964,2014.0,113.0,Stephen Ives,"Documentary, History",USA,,,
+/film/bird/,Bird,1988.0,161.0,Clint Eastwood,"Drama, Music",USA,12487.0,1592.0,3.64
+/film/shank/,Shank,2009.0,94.0,"Simon Pearce, Christian Martin","Drama, Action",UK,589.0,90.0,3.01
+/film/2030/,Nuoc 2030,2014.0,98.0,Minh Nguyen-Vo,"Drama, Science Fiction, Romance, Mystery",Vietnam,,,
+/film/301-302/,301/302,1995.0,100.0,Park Cheol-su,"Horror, Thriller, Mystery",South Korea,2836.0,913.0,3.63
+/film/916/,916,2012.0,125.0,M. Mohanan,"Drama, Family",,,,
+/film/corpse-party/,Corpse Party,2015.0,93.0,Masafumi Yamada,"Horror, Mystery",Japan,1612.0,330.0,2.55
+/film/picco/,Picco,2010.0,108.0,Philip Koch,"Drama, Horror, Crime",Germany,468.0,41.0,3.57
+/film/rascals/,Rascals,2011.0,128.0,David Dhawan,Comedy,India,1604.0,70.0,2.47
+/film/twist/,Twist,2003.0,97.0,Jacob Tierney,Drama,Canada,264.0,37.0,3.2
+/film/881/,881,2007.0,115.0,Royston Tan,"Drama, Comedy",Singapore,263.0,82.0,3.43
+/film/ashby/,Ashby,2015.0,102.0,Tony McNamara,"Drama, Romance, Comedy",USA,5210.0,502.0,2.96
+/film/away-we-go/,Away We Go,2009.0,98.0,Sam Mendes,"Comedy, Romance, Drama","UK, USA",35877.0,5534.0,3.47
+/film/footing/,Footing,2012.0,18.0,Damien Gault,Drama,France,,,
+/film/julie-2013/,Julie,2013.0,106.0,Helena Bergström,"Romance, Drama",Sweden,,,
+/film/metamorphosis/,Metamorphosis,1990.0,96.0,George Eastman,"Horror, Science Fiction","USA, Italy",1569.0,479.0,2.33
+/film/undoing/,Undoing,2007.0,90.0,Chris Chan Lee,Thriller,USA,,,
+/film/unrest/,Unrest,2006.0,88.0,Jason Todd Ipson,"Horror, Mystery",USA,2179.0,330.0,2.38
+/film/boca/,Boca,2010.0,100.0,Flávio Frederico,"Action, Drama, Crime",Brazil,520.0,66.0,2.99
+/film/little-one/,Little One,2013.0,84.0,Darrell James Roodt,Drama,South Africa,,,
+/film/saving-luna/,Saving Luna,2007.0,92.0,,Documentary,,,,
+/film/shine/,Shine,1996.0,105.0,Scott Hicks,Drama,"Australia, UK",27415.0,2682.0,3.72
+/film/stardom/,Stardom,2000.0,100.0,Denys Arcand,"Drama, Comedy","Canada, France",519.0,88.0,3.12
+/film/the-avengers/,The Avengers,1998.0,89.0,Jeremiah S. Chechik,"Adventure, Comedy, Thriller, Action, Science Fiction",USA,20251.0,2191.0,2.04
+/film/born/,Born,2007.0,107.0,Richard Friedman,Horror,USA,346.0,134.0,2.8
+/film/sansar/,Sansar,1987.0,114.0,Rama Rao Tatineni,Drama,,,,
+/film/saturn-3/,Saturn 3,1980.0,87.0,Stanley Donen,"Science Fiction, Thriller","UK, USA",7756.0,1862.0,2.58
+/film/the-hit-1984/,The Hit,1984.0,98.0,Stephen Frears,"Drama, Crime, Thriller",UK,18797.0,4500.0,3.66
+/film/christine-cristina/,Christine Cristina,2009.0,96.0,Stefania Sandrelli,"History, Drama",Italy,,,
+/film/dick/,Dick,1999.0,94.0,Andrew Fleming,"Comedy, Adventure","USA, Canada",48081.0,20663.0,3.57
+/film/buffalo-rider/,Buffalo Rider,1976.0,90.0,"George Lauris, John Fabian, Dick Robinson","Western, Drama, Adventure",USA,337.0,132.0,2.81
+/film/crash-landing/,Crash Landing,2005.0,88.0,Jim Wynorski,Action,"Canada, USA",,,
+/film/faster/,Faster,2003.0,103.0,Mark Neale,"Documentary, Action","USA, Spain",395.0,75.0,3.44
+/film/flashback/,Flashback,1990.0,108.0,Franco Amurri,"Comedy, Action, Crime",USA,2350.0,318.0,3.02
+/film/lost-in-space/,Lost in Space,1998.0,130.0,Stephen Hopkins,"Adventure, Action, Science Fiction",USA,32405.0,2938.0,2.42
+/film/s/,S.,1998.0,96.0,Guido Henderickx,Thriller,Belgium,,,
+/film/sus/,SUS,2010.0,91.0,Robert Heath,Drama,UK,242.0,148.0,3.41
+/film/venus/,Venus,2006.0,95.0,Roger Michell,"Comedy, Drama, Romance",UK,4049.0,464.0,3.38
+/film/1210/,1210,2012.0,73.0,Arseny Gonchukov,Drama,Russia,,,
+/film/dave/,Dave,1993.0,110.0,Ivan Reitman,Comedy,USA,38805.0,7245.0,3.46
+/film/how-nice-to-see-you-alive/,How Good to See You Alive,1989.0,97.0,Lúcia Murat,"Drama, History, Documentary",Brazil,2122.0,593.0,3.89
+/film/regeneration/,Regeneration,1997.0,114.0,Gillies MacKinnon,"War, Drama","Canada, UK",874.0,210.0,3.28
+/film/1958/,1958,1980.0,96.0,Oddvar Bull Tuhus,"Drama, Action, Crime",Norway,,,
+/film/alter-ego/,Alter Ego,2007.0,99.0,"Nicholas Dimitropoulos, George Korgianitis","Drama, Romance",Greece,390.0,33.0,2.81
+/film/barry-lyndon/,Barry Lyndon,1975.0,188.0,Stanley Kubrick,"Drama, History","UK, USA",503243.0,131612.0,4.42
+/film/festung/,Festung,2011.0,88.0,Kirsi Liimatainen,Drama,Germany,,,
+/film/lisa/,Lisa,1990.0,95.0,Gary Sherman,"Romance, Thriller, Horror, Drama",USA,4663.0,1387.0,3.13
+/film/mania/,Mania,1974.0,85.0,Renato Polselli,"Horror, Thriller",Italy,310.0,105.0,3.24
+/film/resurrection/,Resurrection,1999.0,108.0,Russell Mulcahy,"Crime, Mystery, Thriller, Horror",USA,8082.0,2025.0,2.89
+/film/simona/,Simona,1974.0,91.0,Patrick Longchamps,Drama,"Belgium, Italy",,,
+/film/airborne-1998/,Airborne,1998.0,94.0,Julian Grant,Action,"Canada, USA",,,
+/film/all-rounder/,All Rounder,1984.0,128.0,,,,,,
+/film/duma/,Duma,2005.0,100.0,Carroll Ballard,"Drama, Adventure, Family","South Africa, USA",4202.0,515.0,3.56
+/film/fight-or-flight/,Fight or Flight,2009.0,84.0,Peter J. McCarthy,Documentary,,,,
+/film/johanna/,Johanna,2005.0,86.0,Kornél Mundruczó,Drama,"Denmark, Hungary",323.0,28.0,3.37
+/film/mw/,MW,2009.0,129.0,Hitoshi Iwamoto,"Thriller, Drama, Science Fiction",Japan,,,
+/film/ramirez/,Ramírez,2008.0,96.0,Albert Arizza,Thriller,Spain,,,
+/film/sunset/,Sunset,1988.0,107.0,Blake Edwards,"Thriller, Western, Crime, Mystery","Italy, USA",2055.0,337.0,2.81
+/film/withdrawn/,Withdrawn,2017.0,74.0,Adrian Murray,Drama,Canada,,,
+/film/baby-driver/,Baby Driver,2017.0,113.0,Edgar Wright,"Crime, Action","UK, USA",3363498.0,351509.0,3.71
+/film/etienne/,Etienne!,2009.0,88.0,Jeff Mizushima,Comedy,,,,
+/film/macpherson/,MacPherson,2013.0,11.0,Martine Chartrand,"Music, History, Animation",Canada,,,
+/film/mara/,Mara,2018.0,100.0,Clive Tonge,"Thriller, Horror","UK, USA",11121.0,2204.0,2.36
+/film/our-colonial-hangover/,Our Colonial Hangover,2014.0,60.0,Sunny Bergman,"TV Movie, Documentary","Germany, Netherlands, UK",,,
+/film/perjanjian-dengan-iblis/,Perjanjian dengan Iblis,2019.0,80.0,Surya Ardy Octaviand,Horror,Indonesia,,,
+/film/lotte/,Lotte,2016.0,76.0,Julius Schultheiß,Drama,Germany,240.0,23.0,3.17
+/film/riviere/,Breakaway,2023.0,105.0,Hugues Hariche,Drama,France,1598.0,458.0,3.08
+/film/brace-for-impact/,Brace for Impact,2016.0,91.0,Michel Poulette,"Mystery, Thriller, TV Movie",Canada,,,
+/film/narcos/,Narcos,1992.0,105.0,Giuseppe Ferrara,"Crime, Drama","Italy, Spain",9227.0,48.0,4.15
+/film/one-wish/,One Wish,2010.0,104.0,Felix Limardo,"Drama, Comedy",,,,
+/film/1915/,1915,2015.0,82.0,"Garin Hovhannisyan, Alec Mouhibian","History, Drama",,,,
+/film/la-monos/,La moños,1997.0,101.0,Mireia Ros,Drama,Spain,,,
+/film/the-name-you-carry/,The Name You Carry,2015.0,17.0,Hervé Demers,"Drama, Family",Canada,,,
+/film/wet/,Wet,1994.0,29.0,Bob Rafelson,Comedy,,,,
+/film/1989/,1989,2014.0,85.0,"Erzsébet Rácz, Anders Østergaard","History, Documentary","Denmark, Germany, Hungary, Norway",,,
+/film/3688/,3688,2015.0,98.0,Royston Tan,"Comedy, Music",Singapore,,,
+/film/escape-from-pleasure-planet/,Escape from Pleasure Planet,2016.0,82.0,Terrance Ryker,"Romance, Science Fiction, Comedy",USA,,,
+/film/luce/,Luce,2019.0,109.0,Julius Onah,"Drama, Thriller","USA, China",25618.0,6004.0,3.42
+/film/remo/,Remo,2016.0,150.0,Bhagyaraj Kannan,"Comedy, Romance",India,9216.0,796.0,3.04
+/film/france/,France,1996.0,17.0,Diane Baratier,Drama,France,,,
+/film/cave/,Cave,2016.0,85.0,Henrik Martin Dahlsbakken,"Thriller, Adventure",Norway,1171.0,170.0,2.41
+/film/digne/,Digne,2022.0,12.0,Mélanie Pilon,Drama,Canada,,,
+/film/terroir/,Terroir,2014.0,103.0,John Jopson,"Thriller, Mystery, Drama","Italy, UK, USA",,,
+/film/the-boarding-school-girls/,The Boarding School Girls,1905.0,8.0,Edwin S. Porter,Documentary,USA,,,
+/film/the-crew/,The Crew,2000.0,88.0,Michael Dinner,"Action, Comedy, Crime",USA,1245.0,161.0,2.71
+/film/the-forger/,The Forger,2011.0,96.0,Lawrence Roeck,Drama,USA,2254.0,420.0,2.5
+/film/the-isle/,The Isle,2000.0,90.0,Kim Ki-duk,"Thriller, Drama",South Korea,16565.0,2698.0,3.57
+/film/the-return-of-the-musketeers/,The Return of the Musketeers,1989.0,102.0,Richard Lester,"Comedy, Adventure, Action","France, Spain, UK",1614.0,238.0,2.89
+/film/11-14/,11:14,2003.0,86.0,Greg Marcks,"Crime, Thriller, Comedy","Canada, USA",20589.0,3165.0,3.46
+/film/annapolis/,Annapolis,2006.0,108.0,Justin Lin,"Action, Drama",USA,8090.0,935.0,2.86
+/film/bearn/,Bearn,1983.0,118.0,Jaime Chávarri,Drama,Spain,,,
+/film/black/,Black,2005.0,124.0,Sanjay Leela Bhansali,Drama,India,10792.0,1064.0,3.72
+/film/changeling/,Changeling,2008.0,142.0,Clint Eastwood,"Mystery, Drama, Crime",USA,125418.0,10528.0,3.75
+/film/der-die-tollkirsche-ausgrabt/,Digging for Belladonna,2006.0,40.0,Franka Potente,"Comedy, Fantasy",Germany,,,
+/film/domino/,Domino,2005.0,127.0,Tony Scott,"Thriller, Drama, Crime, Action","UK, France, USA",34328.0,4044.0,2.88
+/film/falling-down/,Falling Down,1993.0,113.0,Joel Schumacher,"Thriller, Drama, Crime","USA, France",239494.0,40413.0,3.7
+/film/harry-potter-and-the-deathly-hallows-part-1/,Harry Potter and the Deathly Hallows: Part 1,2010.0,146.0,David Yates,"Adventure, Fantasy","UK, USA",2356537.0,197789.0,3.75
+/film/mcq/,McQ,1974.0,111.0,John Sturges,"Mystery, Thriller, Action, Crime, Drama",USA,2531.0,497.0,3.05
+/film/offline/,Offline,2012.0,115.0,Peter Monsaert,Drama,Belgium,251.0,23.0,3.39
+/film/pit-fighter/,Pit Fighter,2005.0,83.0,Jesse V. Johnson,"Thriller, Drama, Action",USA,296.0,62.0,2.94
+/film/queen-live-at-wembley-stadium/,Queen: Live at Wembley Stadium,1986.0,111.0,Gavin Taylor,Music,UK,9693.0,694.0,4.3
+/film/summer-heat/,Summer Heat,2008.0,96.0,Monique van de Ven,"Crime, Romance, Drama",Netherlands,259.0,29.0,2.94
+/film/weird-science/,Weird Science,1985.0,93.0,John Hughes,"Fantasy, Comedy",USA,106799.0,18470.0,3.09
+/film/beethoven/,Beethoven,1992.0,87.0,Brian Levant,"Comedy, Family",USA,102944.0,6007.0,2.93
+/film/dolls/,Dolls,1987.0,77.0,Stuart Gordon,"Fantasy, Horror","Italy, USA",32840.0,9431.0,3.32
+/film/ein-mensch-wie-dieter-golzower/,Ein Mensch wie Dieter - Golzower,2000.0,122.0,"Winfried Junge, Barbara Junge",Documentary,Germany,,,
+/film/evil/,Evil,2003.0,113.0,Mikael Håfström,Drama,"Sweden, Denmark",22197.0,3194.0,3.78
+/film/evil-aliens/,Evil Aliens,2005.0,93.0,Jake West,"Comedy, Horror, Science Fiction",UK,1603.0,295.0,2.65
+/film/far-cry/,Far Cry,2008.0,95.0,Uwe Boll,"Thriller, Science Fiction, Action","Canada, Germany",8083.0,1300.0,1.62
+/film/in-the-name-of-the-father-1993/,In the Name of the Father,1993.0,133.0,Jim Sheridan,Drama,Ireland,137870.0,19901.0,4.22
+/film/lucky-star/,Lucky Star,1997.0,95.0,Ricardo Franco,Drama,"Spain, Italy, France",1459.0,212.0,3.43
+/film/postal/,Postal,2007.0,100.0,Uwe Boll,"Comedy, Action","Canada, Germany, USA",27817.0,10509.0,2.8
+/film/pusher/,Pusher,1996.0,110.0,Nicolas Winding Refn,"Action, Crime, Drama",Denmark,150536.0,31079.0,3.74
+/film/rampart/,Rampart,2011.0,108.0,Oren Moverman,"Crime, Drama","USA, Ireland",10978.0,1283.0,3.01
+/film/the-lady-vanishes-1979/,The Lady Vanishes,1979.0,97.0,Anthony Page,"Romance, Comedy, Thriller, Mystery",UK,1941.0,437.0,3.08
+/film/the-french-sex-murders/,The French Sex Murders,1972.0,91.0,Ferdinando Merighi,"Mystery, Thriller, Horror","Germany, Italy, France",2305.0,725.0,2.66
+/film/the-madman/,The Madman,1970.0,87.0,Claude Goretta,Drama,Switzerland,,,
+/film/the-mortuary-assistant/,The Mortuary Assistant,2026.0,91.0,Jeremiah Kipp,"Mystery, Horror","USA, UK",30229.0,13751.0,1.5
+/film/the-silent-service/,The Silent Service,2023.0,113.0,Kohei Yoshino,War,"Japan, USA",,,
+/film/visa/,Visa,1983.0,127.0,Balu Kiriyath,Drama,India,,,
+/film/wingspan/,Wingspan,2001.0,88.0,Alistair Donald,"Documentary, Music",,444.0,144.0,3.63
+/film/zero-killed/,Zero Killed,2012.0,81.0,Michal Kosakowski,"Crime, Documentary","Germany, Austria",,,
+/film/akam/,Akam,2013.0,97.0,Shalini Usha Devi,"Thriller, Horror",India,,,
+/film/andante/,Andante,2010.0,101.0,Assaf Tager,"Drama, Science Fiction, Mystery, Thriller",Israel,,,
+/film/andy-warhol/,Andy Warhol,1987.0,76.0,"Kim Evans, Lana Jokel",Documentary,UK,,,
+/film/babar-naam-gandhiji/,Babar Naam Gandhiji,2015.0,106.0,Pavel Bhattacharjee,,,,,
+/film/bona/,Bona,1980.0,86.0,Lino Brocka,Drama,Philippines,4231.0,1879.0,3.83
+/film/chameleon/,Chameleon,2008.0,97.0,Junji Sakamoto,"Comedy, Action, Thriller",Japan,,,
+/film/children-of-monday/,Children of Monday,1997.0,93.0,Alla Surikova,"Comedy, Romance",Russia,,,
+/film/d4/,D4,2010.0,98.0,Darrin Dickerson,"Thriller, Action, Science Fiction, Horror",USA,,,
+/film/death-toll/,Death Toll,2008.0,81.0,Phenomenon,"Action, Thriller",USA,,,
+/film/dias/,Dias,2000.0,10.0,Fernando Segtowick,Drama,Brazil,,,
+/film/dreamkiller/,Dreamkiller,2010.0,110.0,Catherine C. Pirotta,,,,,
+/film/first-voyage/,First Voyage,1980.0,90.0,Nadine Trintignant,Drama,France,,,
+/film/freedom-force/,Freedom Force,2012.0,82.0,Eduardo Schuldt,"Family, Animation, Adventure",Peru,960.0,227.0,2.08
+/film/geisha/,Geisha,1996.0,92.0,"Eduardo Raspo, Rodrigo Ortiz","Crime, Drama","Argentina, Spain",,,
+/film/haunting-soul-from-the-dark-building/,Haunting Soul from the Dark Building,1989.0,93.0,"Mu Deyuan, Ming Liang","Horror, Mystery",China,277.0,94.0,3.39
+/film/hellbender/,Hellbender,2021.0,83.0,"Zelda Adams, Toby Poser, John Adams",Horror,USA,29009.0,7971.0,3.1
+/film/herzog/,Herzog,1997.0,90.0,Mitja Milavec,"Drama, TV Movie",Slovenia,,,
+/film/i-couldve-been-a-hooker/,I Could've Been a Hooker,2011.0,24.0,Baya Kasmi,"Romance, Drama, Comedy",France,,,
+/film/inch-by-inch/,Inch by Inch,1985.0,64.0,Matt Sterling,Romance,USA,,,
+/film/innocent/,Innocent,1999.0,99.0,Costa Natsis,Drama,"France, Greece",,,
+/film/johannes/,Jóhannes,2009.0,78.0,Þorsteinn Gunnar Bjarnason,Comedy,Iceland,,,
+/film/le-dep/,Le Dep,2015.0,78.0,Sonia Bonspille Boileau,Drama,Canada,,,
+/film/love-serenade/,Love Serenade,1996.0,101.0,Shirley Barrett,"Romance, Comedy",Australia,1587.0,547.0,3.53
+/film/magical-girl/,Magical Girl,2014.0,127.0,Carlos Vermut,"Drama, Thriller","France, Spain",15622.0,2585.0,3.91
+/film/mamas-papas/,Mamas & Papas,2010.0,111.0,Alice Nellis,Drama,Czechia,,,
+/film/meat-puppet/,Meat Puppet,2024.0,12.0,Eros Vlahos,"Horror, Comedy, Drama",UK,2720.0,1167.0,3.75
+/film/missile/,Missile,1988.0,115.0,Frederick Wiseman,Documentary,USA,786.0,308.0,3.71
+/film/modi/,Modì,1989.0,99.0,Franco Brogi Taviani,Drama,Italy,,,
+/film/mum-dad/,Mum & Dad,2008.0,84.0,Steven Sheil,"Thriller, Horror",UK,3740.0,648.0,2.86
+/film/narcosis/,Narcosis,2022.0,112.0,Martijn de Jong,"Romance, Mystery, Drama",Netherlands,1362.0,278.0,3.55
+/film/nausea/,Nausea,2015.0,116.0,Zeki Demirkubuz,Drama,Turkey,6964.0,809.0,3.25
+/film/nayak/,Nayak,2001.0,183.0,Munin Barua,"Family, Romance, Drama",,,,
+/film/night-trap/,Night Trap,1993.0,93.0,David A. Prior,"Horror, Thriller",USA,254.0,77.0,2.88
+/film/northern-disco-lights/,Northern Disco Lights,2016.0,70.0,Ben Davis,Documentary,,,,
+/film/o-rage-electrique/,Ô rage électrique,1985.0,80.0,Carl Brubacher,"Documentary, Music",Canada,,,
+/film/olla/,Olla,2019.0,28.0,Ariane Labed,"Comedy, Drama",France,10084.0,1627.0,3.57
+/film/piggy/,Piggy,2012.0,106.0,Kieron Hawkes,Thriller,UK,606.0,143.0,2.93
+/film/rafferty/,Rafferty,1980.0,198.0,Semyon Aranovich,"Mystery, Drama",USSR,,,
+/film/rang/,Rang,1993.0,151.0,Talat Jani,"Drama, Romance",India,,,
+/film/rosewood/,Rosewood,1997.0,142.0,John Singleton,"Thriller, History, Drama, Action",USA,6648.0,1441.0,3.65
+/film/saf/,Saf,2018.0,102.0,Ali Vatansever,Drama,Turkey,397.0,43.0,3.33
+/film/satellite/,Satellite,2005.0,98.0,Jeff Winner,"Drama, Romance",USA,,,
+/film/session/,Session,2011.0,,Haim Bouzaglo,Drama,USA,,,
+/film/siam-sunset/,Siam Sunset,1999.0,91.0,John Polson,"Romance, Comedy","Australia, UK",,,
+/film/signora/,Signora,2004.0,110.0,Francesco Laudadio,Drama,Italy,,,
+/film/spine/,Spine,1986.0,72.0,"John Howard, Justin Simmonds",Horror,USA,373.0,113.0,2.69
+/film/springtime-in-greenland/,Springtime in Greenland,1981.0,24.0,John Paizs,,Canada,277.0,71.0,3.59
+/film/106013/,Outrage,2010.0,109.0,Takeshi Kitano,"Crime, Action, Thriller, Drama","Japan, France",21654.0,3414.0,3.57
+/film/a-new-leaf/,A New Leaf,1971.0,102.0,Elaine May,"Comedy, Romance",USA,39665.0,15479.0,3.95
+/film/anger-management/,Anger Management,2003.0,106.0,Peter Segal,Comedy,USA,190383.0,21195.0,2.88
+/film/before-your-eyes/,Before Your Eyes,2009.0,102.0,Miraz Bezar,"Drama, Thriller, Action","Germany, Turkey",678.0,71.0,3.65
+/film/confetti/,Confetti,2006.0,100.0,Debbie Isitt,"Romance, Comedy",UK,1896.0,309.0,2.63
+/film/k-9/,K-9,1989.0,101.0,Rod Daniel,"Crime, Action, Comedy",USA,16393.0,884.0,2.86
+/film/lucky-luke-and-the-daltons/,Lucky Luke and the Daltons,2004.0,86.0,Philippe Haïm,"Adventure, Comedy, Western","Belgium, France, Germany, Spain",10933.0,587.0,2.03
+/film/near-dark/,Near Dark,1987.0,94.0,Kathryn Bigelow,Horror,USA,98253.0,26968.0,3.52
+/film/samar/,Samar,2013.0,144.0,Thiru,"Action, Thriller",India,1134.0,58.0,3.0
+/film/silk/,Silk,2007.0,107.0,François Girard,"Drama, Romance","Canada, Italy, Japan",3162.0,298.0,2.8
+/film/the-house-that-dripped-blood/,The House That Dripped Blood,1971.0,102.0,Peter Duffell,"Horror, Mystery",UK,14453.0,4159.0,3.24
+/film/the-player/,The Player,1992.0,124.0,Robert Altman,"Mystery, Drama, Thriller",USA,149015.0,41810.0,4.01
+/film/wonderland-2003/,Wonderland,2003.0,104.0,James Cox,"Crime, Mystery, Drama","Canada, USA",8317.0,1211.0,3.12
+/film/blast/,Blast,2004.0,92.0,Anthony Hickox,Action,USA,355.0,68.0,2.95
+/film/infamous/,Infamous,2006.0,110.0,Douglas McGrath,"Crime, Drama",USA,5922.0,739.0,3.37
+/film/return-to-go/,Return to Go,2000.0,90.0,Pierre Sanoussi-Bliss,Comedy,Germany,,,
+/film/somewhere-in-time/,Somewhere in Time,1980.0,103.0,Jeannot Szwarc,"Drama, Romance, Fantasy",USA,31562.0,9434.0,3.53
+/film/missing/,Missing,1982.0,123.0,Costa-Gavras,"Mystery, Thriller, Drama",USA,24843.0,4554.0,3.95
+/film/samsara/,Samsara,2001.0,138.0,Pan Nalin,"Drama, Romance, Adventure","Germany, France, India, Italy",1932.0,238.0,3.72
+/film/the-bear/,The Bear,1988.0,97.0,Jean-Jacques Annaud,"Drama, Family, Adventure",France,20662.0,2272.0,3.89
+/film/the-hunger/,The Hunger,1983.0,97.0,Tony Scott,"Drama, Horror",UK,97803.0,32999.0,3.6
+/film/triad-wars/,Triad Wars,2008.0,112.0,Dennis Law Sau-Yiu,"Action, Crime",Hong Kong,338.0,53.0,3.16
+/film/a-prayer-for-the-dying/,A Prayer for the Dying,1987.0,107.0,Mike Hodges,"Action, Thriller, Crime, Drama",UK,2895.0,419.0,3.03
+/film/evolution/,Evolution,2001.0,102.0,Ivan Reitman,"Action, Comedy, Science Fiction",USA,91881.0,12226.0,2.89
+/film/forbidden-quest/,Forbidden Quest,2006.0,142.0,Kim Dae-woo,"Romance, Comedy",South Korea,257.0,14.0,3.17
+/film/fright-night/,Fright Night,1985.0,107.0,Tom Holland,"Comedy, Horror",USA,158263.0,42018.0,3.56
+/film/haven/,Haven,2004.0,115.0,Frank E. Flowers,"Drama, Crime","Germany, Spain, UK, USA",1396.0,136.0,2.91
+/film/mansfield-park/,Mansfield Park,1999.0,112.0,Patricia Rozema,"Drama, Romance","UK, USA",22053.0,4984.0,3.11
+/film/men-of-war/,Men of War,1994.0,103.0,Perry Lang,"Action, Thriller, War, Drama","USA, Spain, Thailand",1919.0,381.0,2.98
+/film/trafficked-2017/,Trafficked,2017.0,104.0,Will Wallace,,,1235.0,258.0,2.84
+/film/valo/,Valo,2005.0,84.0,Kaija Juurikkala,"Family, Drama","Finland, Norway, Sweden",,,
+/film/vanquish/,Vanquish,2021.0,96.0,George Gallo,"Adventure, Thriller, Action",USA,2404.0,593.0,1.64
+/film/we-used-to-be-cool/,We Used to Be Cool,2016.0,96.0,Marie Kreutzer,Comedy,Austria,312.0,37.0,3.28
+/film/will/,Will,2011.0,102.0,Ellen Perry,"Drama, Family",UK,1023.0,139.0,3.31
+/film/zappa/,Zappa,1983.0,103.0,Bille August,Drama,Denmark,1832.0,220.0,3.58
+/film/abby/,Abby,1974.0,89.0,William Girdler,Horror,USA,2268.0,762.0,3.09
+/film/backbone/,Backbone,1975.0,86.0,Vlatko Gilić,"Drama, Horror",Yugoslavia,349.0,109.0,3.34
+/film/bark/,Bark!,2002.0,98.0,Kasia Adamik,"Comedy, Romance",USA,,,
+/film/blade/,Blade,1998.0,121.0,Stephen Norrington,"Action, Horror",USA,494881.0,105800.0,3.52
+/film/breakout-1998/,Breakout,1998.0,95.0,John Bradshaw,"Family, Comedy, Drama",Canada,,,
+/film/craving/,Craving,2018.0,95.0,Saskia Diesing,"Drama, Comedy",Netherlands,,,
+/film/ellipsis/,Ellipsis,2006.0,104.0,Andrey Eshpay,Drama,Russia,,,
+/film/entity/,Entity,2012.0,87.0,Steve Stone,"Thriller, Horror",UK,983.0,219.0,2.44
+/film/fatale/,Fatale,2020.0,102.0,Deon Taylor,"Thriller, Drama",USA,12681.0,2991.0,2.24
+/film/golgo-13/,Golgo 13,1973.0,104.0,Junya Satō,"Crime, Action","Japan, Iran",932.0,264.0,3.21
+/film/in-our-day/,In Our Day,2023.0,84.0,Hong Sang-soo,Drama,South Korea,6454.0,1936.0,3.57
+/film/jaime/,Jaime,1999.0,111.0,António-Pedro Vasconcelos,Drama,"Portugal, Brazil, Luxembourg",573.0,93.0,3.47
+/film/love-khichdi/,Love Khichdi,2009.0,130.0,Srinivas Bhashyam,"Drama, Romance, Comedy",India,,,
+/film/marguerites-theorem/,Marguerite's Theorem,2023.0,114.0,Anna Novion,"Drama, Mystery","France, Switzerland",17744.0,3905.0,3.32
+/film/mechanism/,Mechanism,2000.0,94.0,Đorđe Milosavljević,"Crime, Action",Yugoslavia,267.0,32.0,3.15
+/film/moonfall/,Moonfall,2022.0,131.0,Roland Emmerich,"Science Fiction, Action","Hong Kong, UK, USA",174161.0,48790.0,2.0
+/film/mumon-the-land-of-stealth/,Mumon: The Land of Stealth,2017.0,125.0,Yoshihiro Nakamura,"Romance, History, War, Action",Japan,488.0,83.0,3.34
+/film/on-meditation/,On Meditation,2016.0,110.0,Rebecca Dreyfus,Documentary,,,,
+/film/path/,Path,2015.0,85.0,Lucio A. Rojas,"Drama, Thriller, Horror",Chile,482.0,118.0,2.7
+/film/phoenix-point/,Phoenix Point,2005.0,80.0,Randala,Science Fiction,USA,,,
+/film/red-blue/,Red & Blue,2003.0,112.0,Rudolf Thome,Drama,Germany,,,
+/film/sakura-jam/,Sakura Jam,2011.0,91.0,Yuliya Aug,"Romance, Comedy",Russia,,,
+/film/scenario/,Scenario,2014.0,89.0,"Philip Widmann, Karsten Krause",Documentary,Germany,,,
+/film/soul/,Soul,2013.0,111.0,Chung Mong-hong,"Mystery, Thriller, Drama",Taiwan,448.0,68.0,3.32
+/film/tenet/,Tenet,2020.0,150.0,Christopher Nolan,"Science Fiction, Action, Thriller","UK, USA",2022346.0,373202.0,3.47
+/film/the-amityville-haunting/,The Amityville Haunting,2011.0,86.0,Geoff Meed,Horror,USA,1880.0,475.0,1.6
+/film/the-armoire/,The Armoire,2009.0,22.0,Jamie Travis,Drama,Canada,306.0,73.0,3.6
+/film/the-dark-room/,The Dark Room,2000.0,107.0,Marie-Christine Questerbert,Drama,"Canada, France, Italy, Luxembourg",,,
+/film/the-ghost-bride/,The Ghost Bride,2017.0,111.0,Chito S. Roño,Horror,Philippines,1072.0,258.0,2.92
+/film/the-magic-circle/,The Magic Circle,1970.0,96.0,Per Berglund,Crime,Sweden,,,
+/film/the-s-word/,The S Word,2017.0,93.0,Lisa J. Klein,,,,,
+/film/they-are-we/,They Are We,2014.0,77.0,Emma Christopher,Documentary,Australia,,,
+/film/untitled-1-prayerielandescape/,Untitled 1 (Prayerielandescape),2004.0,6.0,Solomon Nagler,,Canada,,,
+/film/webmaster/,Webmaster,1998.0,97.0,Thomas Borch Nielsen,"Science Fiction, Thriller","Denmark, Sweden",230.0,67.0,3.05
+/film/acadia-acadia/,Acadia Acadia?!?,1971.0,118.0,"Michel Brault, Pierre Perrault",Documentary,Canada,394.0,94.0,3.78
+/film/animalada/,Animalada,2001.0,92.0,Sergio Bizzio,Comedy,Argentina,,,
+/film/dead-mans-hand/,Dead Man's Hand,2002.0,82.0,"Philippe Boon, Laurent Brandenbourger",Comedy,"Belgium, France, Luxembourg",,,
+/film/high-above/,High Above,2019.0,104.0,Oksana Karas,"Romance, Drama",Russia,,,
+/film/natural-enemy/,Natural Enemy,1996.0,88.0,Douglas Jackson,"Horror, Drama, Crime","Canada, USA",,,
+/film/no-exit/,No Exit,1995.0,96.0,Damian Lee,Action,Canada,252.0,96.0,2.8
+/film/ships/,Ships,2013.0,97.0,Elif Refiğ,Drama,,,,
+/film/take-it-from-the-top/,Take It from the Top,1978.0,97.0,Nicole de Buron,Comedy,France,,,
+/film/a-street-cat-named-bob/,A Street Cat Named Bob,2016.0,103.0,Roger Spottiswoode,"Drama, Family","UK, USA, Luxembourg",35367.0,6158.0,3.68
+/film/a-wrinkle-in-time-2018/,A Wrinkle in Time,2018.0,109.0,Ava DuVernay,"Family, Fantasy, Adventure, Science Fiction",USA,101225.0,13827.0,2.21
+/film/anna-and-the-apocalypse/,Anna and the Apocalypse,2017.0,98.0,John McPhail,"Fantasy, Comedy, Horror",UK,49125.0,17754.0,3.07
+/film/ashes/,Ashes,2010.0,95.0,Elias Matar,"Horror, Fantasy, Science Fiction, Thriller",USA,,,
+/film/blackwood/,Blackwood,2014.0,100.0,Adam Wimpenny,"Horror, Thriller",UK,394.0,76.0,3.03
+/film/fantasy-life/,Fantasy Life,2025.0,91.0,Matthew Shear,"Comedy, Romance, Drama","USA, Canada",5494.0,2487.0,2.97
+/film/gemma-bovery/,Gemma Bovery,2014.0,99.0,Anne Fontaine,"Comedy, Drama, Romance","UK, France",4973.0,622.0,3.0
+/film/influence/,Influence,2015.0,110.0,Łukasz Barczyk,"Thriller, Fantasy, War","Poland, Czechia",,,
+/film/instant-death/,Instant Death,2017.0,84.0,Ara Paiaya,"Crime, Action",UK,214.0,66.0,2.82
+/film/kubota/,Kubota,1982.0,20.0,Jonny Silver,"Documentary, Music",Canada,,,
+/film/life-is-love/,Life is Love,2014.0,78.0,"Kathleen J. Powell, Halfdan Hussey",,,,,
+/film/look-see-a-portrait-of-wendell-berry/,Look & See: A Portrait of Wendell Berry,2016.0,82.0,"Laura Dunn, Jef Sewell",Documentary,USA,236.0,69.0,3.51
+/film/mindbender/,Mindbender,1996.0,93.0,Ken Russell,"TV Movie, Drama, History","Israel, USA",,,
+/film/patron/,Patron,2013.0,71.0,Pia Andell,Documentary,Finland,,,
+/film/sahasa-simha/,Sahasa Simha,1982.0,,Joe Simon,"Drama, Crime, Action",,,,
+/film/saki/,Saki,2017.0,109.0,Yûichi Onuma,Comedy,Japan,,,
+/film/solovky-power/,Solovky Power,1988.0,93.0,Marina Goldovskaya,Documentary,USSR,,,
+/film/spyder/,Spyder,2017.0,145.0,A.R. Murugadoss,"Action, Thriller, Crime",India,11407.0,669.0,2.53
+/film/subversion/,Subversion,1979.0,95.0,Stanislav Stanojevic,"Fantasy, Drama",France,,,
+/film/tache/,Tache,2007.0,76.0,Igor Cobileanski,Comedy,Romania,,,
+/film/the-beautiful-occasion/,The Beautiful Occasion,2017.0,79.0,"Isild Le Besco, Nicolas Hidiroglou",Drama,France,,,
+/film/the-light-between-oceans/,The Light Between Oceans,2016.0,133.0,Derek Cianfrance,"Romance, Drama","India, UK, USA",41602.0,4937.0,3.45
+/film/the-lovebirds/,The Lovebirds,2020.0,87.0,Michael Showalter,"Romance, Comedy",USA,76264.0,16986.0,2.9
+/film/viola/,Viola,2012.0,65.0,Matías Piñeiro,Drama,"USA, Argentina",1551.0,321.0,3.51
+/film/chutney/,Chutney,2016.0,17.0,Jyoti Kapur Das,Thriller,India,2243.0,523.0,3.53
+/film/dead-7-2016/,Dead 7,2016.0,89.0,Danny Roew,"Horror, Western, Comedy",USA,657.0,209.0,2.45
+/film/dirty-blood/,Dirty Blood,2012.0,130.0,Kang Hyo-jin,Crime,South Korea,,,
+/film/growing-pains/,Growing Pains,1979.0,90.0,Ze'ev Revach,"Family, Drama, Romance",Israel,,,
+/film/hau-drauf-kleiner/,"Hau drauf, Kleiner",1974.0,82.0,May Spils,Comedy,Germany,,,
+/film/haunted-2014/,Haunted,2014.0,113.0,Liwaa Yazji,Documentary,,,,
+/film/love-me-2014-2/,Love Me,2014.0,7.0,Barbara Sternberg,,Canada,,,
+/film/diep/,Diep,2005.0,83.0,Simone van Dusseldorp,Drama,Netherlands,,,
+/film/ed/,Ed,1996.0,94.0,Bill Couturié,"Comedy, Family",USA,4160.0,720.0,1.89
+/film/entourage/,Entourage,2015.0,104.0,Doug Ellin,"Comedy, Drama",USA,48092.0,9612.0,2.94
+/film/ergo/,Ergo,2008.0,12.0,Géza M. Tóth,Animation,Hungary,,,
+/film/forest/,Forest,2003.0,90.0,Benedek Fliegauf,Drama,Hungary,266.0,22.0,3.48
+/film/gothic/,Gothic,1986.0,88.0,Ken Russell,Horror,UK,23058.0,8006.0,3.28
+/film/hur-kunde-hon-leva-som-om-det-inte-fanns/,Hur kunde hon leva som om det inte fanns,2010.0,73.0,Ingela Lekfalk,Documentary,Sweden,,,
+/film/landes/,Landes,2013.0,90.0,François-Xavier Vives,Drama,"France, Belgium",,,
+/film/lasting/,Lasting,2013.0,89.0,Jacek Borcuch,"Romance, Drama",Poland,314.0,31.0,3.12
+/film/life-in-stills/,Life in Stills,2011.0,60.0,Tamar Tal,Documentary,"Germany, Israel",,,
+/film/lloyd/,Lloyd,2001.0,74.0,Hector Barron,"Comedy, Family",USA,383.0,83.0,3.29
+/film/microclimat/,Microclimat,2007.0,,Marie Hélia,,,,,
+/film/noel/,Noel,2004.0,96.0,Chazz Palminteri,Drama,"Canada, USA",8531.0,1790.0,2.68
+/film/personal-services/,Personal Services,1987.0,105.0,Terry Jones,Comedy,UK,1243.0,278.0,3.39
+/film/persons-unknown/,Persons Unknown,1996.0,99.0,George Hickenlooper,"Thriller, Action",USA,213.0,17.0,3.17
+/film/raiders-of-the-lost-ark/,Raiders of the Lost Ark,1981.0,115.0,Steven Spielberg,"Adventure, Action",USA,1420765.0,183651.0,4.16
+/film/rita/,Rita,1958.0,81.0,Ada Neretniece,"Drama, War",USSR,,,
+/film/shanks/,Shanks,1974.0,93.0,William Castle,"Horror, Fantasy",USA,1270.0,458.0,3.11
+/film/shelter/,Shelter,2007.0,89.0,Jonah Markowitz,"Romance, Drama",USA,24784.0,7184.0,3.66
+/film/the-beverly-hillbillies/,The Beverly Hillbillies,1993.0,93.0,Penelope Spheeris,"Family, Comedy",USA,16054.0,1846.0,2.66
+/film/the-boys-are-back/,The Boys Are Back,2009.0,104.0,Scott Hicks,Drama,"Australia, UK",1891.0,137.0,3.26
+/film/the-pope-must-die/,The Pope Must Die,1991.0,99.0,Peter Richardson,Comedy,UK,588.0,87.0,2.98
+/film/toys/,Toys,1992.0,122.0,Barry Levinson,"Comedy, Science Fiction, Fantasy",USA,35133.0,6219.0,2.82
+/film/tunnel/,Tunnel,2002.0,94.0,Daniel Baldwin,"Action, Thriller",USA,,,
+/film/valu/,Valu,2008.0,123.0,Umesh Vinayak Kulkarni,Comedy,India,258.0,35.0,3.56
+/film/viva/,Viva,2007.0,120.0,Anna Biller,"Drama, Comedy",USA,5764.0,1932.0,3.43
+/film/we/,W.E.,2011.0,119.0,Madonna,"Romance, Drama","UK, USA",6118.0,1090.0,2.89
+/film/who/,Who?,1974.0,93.0,Jack Gold,"Drama, Mystery, Science Fiction, Thriller","UK, USA",1044.0,344.0,3.05
+/film/with-love-lilly/,"With Love, Lilly",2003.0,98.0,Larisa Sadilova,"Comedy, Romance, Drama",Russia,,,
+/film/zur-falschen-zeit-am-falschen-ort/,Zur falschen Zeit am falschen Ort,2005.0,62.0,Tamara Milosevic,Documentary,Germany,,,
+/film/a-fine-mess/,A Fine Mess,1986.0,90.0,Blake Edwards,Comedy,USA,797.0,121.0,2.77
+/film/apollo-18/,Apollo 18,2011.0,86.0,Gonzalo López-Gallego,"Horror, Thriller, Science Fiction","Canada, Russia, USA",38593.0,6359.0,2.34
+/film/casper/,Casper,1995.0,100.0,Brad Silberling,"Family, Fantasy, Comedy",USA,338421.0,43300.0,3.21
+/film/continental-circus/,Continental Circus,1972.0,102.0,Jérôme Laperrousaz,Documentary,France,,,
+/film/coup-de-grace/,Coup de Grâce,1976.0,95.0,Volker Schlöndorff,"Drama, War","Germany, France",1240.0,222.0,3.56
+/film/drama/,Drama,2010.0,80.0,Matias Lira,Drama,"Argentina, Chile",433.0,45.0,3.04
+/film/drifters/,Drifters,2011.0,111.0,Matteo Rovere,"Comedy, Romance, Drama",Italy,484.0,58.0,3.01
+/film/flag/,Flag,1987.0,101.0,Jacques Santi,"Crime, Action","France, Canada",,,
+/film/funny-lady/,Funny Lady,1975.0,136.0,Herbert Ross,"Drama, Comedy, Romance",USA,3412.0,776.0,3.04
+/film/garfield-a-tail-of-two-kitties/,Garfield: A Tail of Two Kitties,2006.0,86.0,Tim Hill,"Adventure, Family, Comedy","UK, USA",127530.0,12580.0,2.57
+/film/home-alone-2-lost-in-new-york/,Home Alone 2: Lost in New York,1992.0,120.0,Chris Columbus,"Family, Comedy, Adventure",USA,1356598.0,163085.0,3.63
+/film/kids/,Kids,1995.0,91.0,Larry Clark,"Crime, Drama",USA,270891.0,63553.0,3.33
+/film/le-stelle-inquiete/,Le stelle inquiete,2010.0,,Emanuela Piovano,,,,,
+/film/the-land-that-time-forgot-2009/,The Land That Time Forgot,2009.0,90.0,C. Thomas Howell,"Action, TV Movie, Fantasy, Science Fiction, Adventure",USA,670.0,154.0,2.34
+/film/blood-for-dracula/,Blood for Dracula,1974.0,103.0,Paul Morrissey,"Horror, Comedy","France, Italy, USA",16138.0,5720.0,3.21
+/film/gods-and-generals/,Gods and Generals,2003.0,219.0,Ronald F. Maxwell,"History, War, Drama",USA,6039.0,886.0,2.68
+/film/great-expectations-2012/,Great Expectations,2012.0,128.0,Mike Newell,"Drama, Romance","UK, USA",8043.0,962.0,2.96
+/film/hyenas/,Hyenas,2010.0,92.0,Eric Weston,"Drama, Horror",USA,241.0,77.0,2.64
+/film/koest/,Koest,2008.0,8.0,Simone van Dusseldorp,Drama,Netherlands,,,
+/film/peekaboo/,Peekaboo,2006.0,91.0,Yves Caumon,Drama,,,,
+/film/sinbad-and-the-eye-of-the-tiger/,Sinbad and the Eye of the Tiger,1977.0,113.0,Sam Wanamaker,"Fantasy, Family, Adventure","UK, USA",6433.0,1079.0,3.15
+/film/the-9-11-commission-report/,The 9/11 Commission Report,2006.0,86.0,Leigh Scott,"Drama, Thriller",USA,,,
+/film/the-spy-who-loved-me/,The Spy Who Loved Me,1977.0,125.0,Lewis Gilbert,"Thriller, Action, Adventure","UK, USA",114483.0,22147.0,3.49
+/film/underdogs/,Underdogs,2008.0,92.0,Jan-Hinrik Drevs,"Family, Action, Drama",Germany,,,
+/film/virginia/,Virginia,2010.0,111.0,Dustin Lance Black,Drama,USA,865.0,132.0,3.0
+/film/beer/,Beer,1985.0,82.0,Patrick Kelly,Comedy,USA,451.0,136.0,3.05
+/film/cage/,Cage,1989.0,100.0,Lang Elliott,"Action, Thriller, Drama",USA,447.0,97.0,3.05
+/film/colors/,Colors,1988.0,120.0,Dennis Hopper,"Action, Drama, Crime, Thriller",USA,23694.0,3384.0,3.28
+/film/dogfight/,Dogfight,1991.0,94.0,Nancy Savoca,"Romance, Drama",USA,27712.0,9318.0,3.87
+/film/howl/,Howl,2010.0,84.0,"Jeffrey Friedman, Rob Epstein",Drama,USA,10656.0,1304.0,3.24
+/film/not-a-love-story-a-film-about-pornography/,Not a Love Story: A Film About Pornography,1981.0,69.0,Bonnie Sherr Klein,Documentary,Canada,283.0,89.0,3.4
+/film/roja/,Roja,1992.0,137.0,Mani Ratnam,"Drama, Action, Romance",India,8490.0,1110.0,3.6
+/film/strahl/,Strähl,2004.0,83.0,Manuel Flurin Hendry,"Drama, Crime",Switzerland,,,
+/film/sylvia/,Sylvia,2003.0,109.0,Christine Jeffs,"Drama, Romance",UK,10306.0,2271.0,3.0
+/film/the-hill/,The Hill,1965.0,123.0,Sidney Lumet,"Drama, War","UK, USA",11781.0,2005.0,4.07
+/film/the-wild-geese/,The Wild Geese,1978.0,134.0,Andrew V. McLaglen,"War, Adventure, Thriller, Action",UK,6251.0,1161.0,3.3
+/film/the-flood/,The Flood,2011.0,101.0,Guy Nattiv,Drama,"Israel, Canada, France, Germany",,,
+/film/third-person/,Third Person,2013.0,137.0,Paul Haggis,"Romance, Drama","Belgium, Germany, UK, USA",7252.0,745.0,2.87
+/film/troublemaker/,Troublemaker,1988.0,98.0,Andy Bausch,"Comedy, Crime","Luxembourg, Germany",,,
+/film/una-grande-voglia-damore/,Una grande voglia d'amore,1994.0,85.0,Ninì Grassia,Comedy,Italy,,,
+/film/va-la-madre/,Va la madre,2006.0,104.0,Carlos Mario Aguirre,Comedy,Colombia,,,
+/film/vals/,Vals,2014.0,120.0,Anita Lackenberger,"Drama, History",Austria,,,
+/film/vaya/,Vaya,2016.0,110.0,Akin Omotoso,Drama,South Africa,,,
+/film/werewolves-within/,Werewolves Within,2021.0,96.0,Josh Ruben,"Horror, Comedy",USA,68177.0,19275.0,3.02
+/film/wild-wheels/,Wild Wheels,1992.0,63.0,Harrod Blank,Documentary,,233.0,102.0,3.65
+/film/zoombies/,Zoombies,2016.0,90.0,Glenn Miller,"Action, Horror, Science Fiction",USA,4520.0,1407.0,1.86
+/film/zunj/,Zunj,1975.0,145.0,,,,,,
+/film/100-streets/,100 Streets,2016.0,93.0,Jim O'Hanlon,Drama,UK,1565.0,246.0,2.7
+/film/affair/,Affair,2010.0,80.0,Nayato Fio Nuala,"Drama, Horror, Thriller",Indonesia,,,
+/film/by-any-means/,By Any Means,2017.0,84.0,Leighton Spence,"Mystery, Thriller, Drama, Crime",Bermuda,,,
+/film/calla/,Calla,1999.0,98.0,Song Hae-sung,"Drama, Fantasy",South Korea,,,
+/film/cham/,Cham,1980.0,80.0,Laco Adamik,TV Movie,,,,
+/film/cole/,Cole,2009.0,95.0,Carl Bessai,"Drama, Romance",Canada,,,
+/film/comfort-and-indifference/,Comfort and Indifference,1982.0,109.0,Denys Arcand,Documentary,Canada,507.0,91.0,3.69
+/film/deep-freeze/,Deep Freeze,2002.0,83.0,John Carl Buechler,"Science Fiction, Action, Horror",USA,593.0,222.0,2.57
+/film/devils-playground/,Devil's Playground,2002.0,77.0,Lucy Walker,Documentary,USA,1890.0,429.0,3.49
+/film/dogs-cats/,Dogs & Cats,2004.0,94.0,Nami Iguchi,"Comedy, Drama",Japan,,,
+/film/dore/,Dore,1995.0,,,,,,,
+/film/drop-off/,Drop Off,2016.0,90.0,Lyman Dayton,Family,,,,
+/film/elza/,Elza,2011.0,78.0,Mariette Monpierre,Drama,"Guadeloupe, France",,,
+/film/erikas-passions/,Erika's Passions,1976.0,67.0,Ula Stöckl,"Drama, TV Movie",Germany,,,
+/film/fly-away/,Fly Away,2011.0,85.0,Janet Grillo,"Romance, Drama",,,,
+/film/flynn/,Flynn,1993.0,95.0,Frank Howson,Drama,"Australia, USA",,,
+/film/freda/,Freda,2021.0,89.0,Gessica Généus,Drama,"Benin, France, Haiti, Qatar",2473.0,456.0,3.54
+/film/gair/,Gair,1999.0,,Ashok Gaikwad,"Drama, Action",,,,
+/film/harold/,Harold,2008.0,90.0,T. Sean Shannon,Comedy,USA,631.0,82.0,2.8
+/film/insan/,Insan,2005.0,142.0,K. Subash,"Drama, Action, Crime",India,326.0,13.0,2.89
+/film/joy-of-mans-desiring/,Joy of Man's Desiring,2014.0,70.0,Denis Côté,Documentary,Canada,363.0,55.0,3.38
+/film/juan/,Juan,2011.0,100.0,Kasper Holten,"Romance, Drama, Music",,,,
+/film/lacuna/,Lacuna,2012.0,96.0,"Derek Tsang Kwok-Cheung, Wan Chi-Man","Drama, Comedy, Romance",China,,,
+/film/looking-for-cheyenne/,Looking for Cheyenne,2005.0,86.0,Valérie Minetto,"Drama, Romance",France,,,
+/film/monte-walsh/,Monte Walsh,2003.0,117.0,Simon Wincer,Western,USA,545.0,112.0,3.32
+/film/national-lampoons-gold-diggers/,National Lampoon's Gold Diggers,2003.0,87.0,Gary Preisler,Comedy,USA,489.0,73.0,2.48
+/film/nawara/,Nawara,2016.0,122.0,Hala Khalil,Drama,Egypt,1649.0,230.0,3.62
+/film/neck/,Neck,2010.0,96.0,Takeshi Shirakawa,,Japan,,,
+/film/no-touching-at-all/,No Touching at All,2014.0,85.0,Chihiro Amano,"Romance, Drama",Japan,1246.0,278.0,3.16
+/film/odd-couple/,Odd Couple,2022.0,117.0,Prashant Johari,,India,,,
+/film/onde/,Onde,2005.0,90.0,Francesco Fei,Drama,Italy,,,
+/film/one-on-one-1978/,One on One,1978.0,99.0,"Erland Josephson, Sven Nykvist, Ingrid Thulin",Drama,Sweden,,,
+/film/patient-seven/,Patient Seven,2016.0,116.0,"Danny Draven, Paul Davis, Ómar Örn Hauksson, Dean Hewison, Erlingur Thoroddsen, Joel Morgan, Johannes Persson, Rasmus Wassberg, Nicholas Peterson","Thriller, Horror",USA,2239.0,587.0,2.36
+/film/pelli/,Pelli,1966.0,,,,,,,
+/film/reunion-1994/,Reunion,1994.0,100.0,Lee Grant,"TV Movie, Drama",USA,,,
+/film/shadow-force/,Shadow Force,1992.0,80.0,Ken Lamkin,"Action, Crime",,,,
+/film/shadowplay/,Shadowplay,2007.0,88.0,Derek Osedach,"Science Fiction, Thriller",USA,,,
+/film/sin/,Sin,2003.0,107.0,Michael Stevens,Crime,USA,312.0,45.0,2.91
+/film/soul-survivor/,Soul Survivor,1995.0,89.0,Stephen Williams,Drama,Canada,,,
+/film/soulbound/,Soulbound,2011.0,105.0,Caio Sóh,"Drama, Romance",Brazil,930.0,185.0,3.42
+/film/the-great-irish-famine/,The Great Irish Famine,1996.0,86.0,Pete Lawrence,Documentary,,,,
+/film/the-oath/,The Oath,2010.0,90.0,Laura Poitras,Documentary,"Cuba, USA",898.0,145.0,3.67
+/film/the-red-awn/,The Red Awn,2007.0,101.0,Cai Shangjun,Drama,China,,,
+/film/the-survivor/,The Survivor,1981.0,98.0,David Hemmings,"Thriller, Mystery, Horror",Australia,1505.0,396.0,2.76
+/film/chantal/,Chantal,2007.0,96.0,Tony Marsiglia,Drama,USA,271.0,107.0,2.97
+/film/death-mask/,Death Mask,1995.0,87.0,Steve Latshaw,Horror,USA,203.0,68.0,3.05
+/film/enemy-mind/,Enemy Mind,2010.0,,,,,,,
+/film/fred/,Fred,1997.0,97.0,Pierre Jolivet,Crime,France,217.0,15.0,3.31
+/film/kings/,Kings,2007.0,88.0,Tommy Collins,Drama,"Ireland, UK",,,
+/film/red/,Red,2002.0,176.0,Singampuli,"Drama, Action, Romance",India,617.0,41.0,3.02
+/film/safar/,Safar,,55.0,,,Iran,,,
+/film/magnus/,Magnús,1989.0,93.0,Þráinn Bertelsson,"Comedy, Drama",Iceland,,,
+/film/prince-of-persia-the-sands-of-time/,Prince of Persia: The Sands of Time,2010.0,116.0,Mike Newell,"Action, Fantasy, Adventure",USA,196449.0,12722.0,2.63
+/film/ronin/,Ronin,1998.0,122.0,John Frankenheimer,"Thriller, Action, Crime","UK, USA",122442.0,20252.0,3.57
+/film/the-i-inside/,The I Inside,2004.0,90.0,Roland Suso Richter,"Drama, Thriller, Mystery","UK, USA, Germany",2807.0,339.0,2.91
+/film/transformers-dark-of-the-moon/,Transformers: Dark of the Moon,2011.0,154.0,Michael Bay,"Adventure, Action, Science Fiction",USA,486566.0,53707.0,2.91
+/film/wimbledon/,Wimbledon,2004.0,98.0,Richard Loncraine,"Comedy, Romance","UK, France",59510.0,11359.0,3.1
+/film/bad-teacher/,Bad Teacher,2011.0,92.0,Jake Kasdan,Comedy,USA,228894.0,25220.0,2.52
+/film/chariots-of-fire/,Chariots of Fire,1981.0,123.0,Hugh Hudson,"History, Drama",UK,51939.0,8755.0,3.38
+/film/force-10-from-navarone/,Force 10 from Navarone,1978.0,114.0,Guy Hamilton,"Drama, War, Adventure","UK, USA",9627.0,1584.0,3.23
+/film/happy-feet-two/,Happy Feet Two,2011.0,99.0,George Miller,"Animation, Family, Comedy","Australia, USA",100591.0,9423.0,2.7
+/film/havana/,Havana,1990.0,144.0,Sydney Pollack,"Romance, Drama",USA,3602.0,422.0,3.01
+/film/march-or-die/,March or Die,1977.0,107.0,Dick Richards,"War, Drama, Adventure",UK,1835.0,336.0,3.1
+/film/nixon/,Nixon,1995.0,192.0,Oliver Stone,"History, Drama",USA,22306.0,4635.0,3.63
+/film/roma/,Roma,1972.0,120.0,Federico Fellini,"Comedy, Drama","France, Italy",24540.0,4382.0,3.86
+/film/afterlife/,After.Life,2009.0,104.0,Agnieszka Wojtowicz-Vosloo,"Horror, Thriller, Mystery, Drama",USA,14374.0,2253.0,2.68
+/film/contraband/,Contraband,1980.0,97.0,Lucio Fulci,"Action, Crime",Italy,4175.0,1124.0,3.36
+/film/defiance/,Defiance,2008.0,137.0,Edward Zwick,"War, History, Drama",USA,55064.0,3286.0,3.39
+/film/ladies-in-lavender/,Ladies in Lavender,2004.0,104.0,Charles Dance,"Drama, Romance",UK,5370.0,1163.0,3.26
+/film/predator/,Predator,1987.0,107.0,John McTiernan,"Thriller, Adventure, Science Fiction, Action","USA, Mexico",660594.0,104375.0,3.78
+/film/fly/,Fly,1970.0,25.0,"John Lennon, Yoko Ono",,USA,781.0,307.0,3.02
+/film/hoard/,Hoard,2023.0,126.0,Luna Carmoon,"Romance, Fantasy, Drama",UK,16107.0,6449.0,3.47
+/film/indivisible/,Indivisible,2016.0,100.0,Edoardo De Angelis,Drama,Italy,1353.0,130.0,3.46
+/film/moos/,Moos,2016.0,91.0,Job Gosschalk,"Comedy, Romance",,,,
+/film/morgan/,Morgan,2012.0,89.0,Michael D. Akers,Drama,USA,431.0,85.0,3.07
+/film/nonsense-revolution/,Nonsense Revolution,2008.0,83.0,Ann Verrall,,Canada,,,
+/film/peterloo/,Peterloo,2018.0,155.0,Mike Leigh,"Drama, History",UK,8668.0,2068.0,3.47
+/film/prank/,Prank,2013.0,82.0,Yiuwing Lam,"Horror, Crime",USA,239.0,43.0,2.85
+/film/riz/,Riz,2015.0,75.0,"Guido Gonzalez, S. Shakthidharan",Drama,Australia,,,
+/film/santos/,Santos,2008.0,100.0,Nicolás López,"Science Fiction, Action, Comedy","Chile, Spain",,,
+/film/stargazer/,Stargazer,2011.0,80.0,Paul Eilers,Drama,South Africa,,,
+/film/the-advocate-a-missing-body/,The Advocate: A Missing Body,2015.0,117.0,Huh Jong-ho,"Action, Thriller",South Korea,924.0,101.0,3.21
+/film/the-home-front-2010/,The Home Front,2010.0,40.0,Phie Ambo,,,,,
+/film/a-recipe-of-the-witch/,A recipe of the witch,2003.0,92.0,Tatyana Voronetskaya,"Comedy, Romance",Russia,,,
+/film/another-me/,Another Me,2013.0,86.0,Isabel Coixet,"Thriller, Drama, Horror, Mystery","Spain, UK",3579.0,520.0,2.15
+/film/apparition/,Apparition,2012.0,87.0,Isabel Sandoval,Drama,Philippines,1136.0,396.0,3.49
+/film/au-bord-de-la-riviere/,au bord de la rivière,2014.0,3.0,Mike Rollo,,,,,
+/film/belli/,Belli,2014.0,,Mussanje Mahesh,Romance,India,,,
+/film/boeing-boeing-2018/,Boeing Boeing,2018.0,110.0,Jean-Paul Andret,Comedy,Belgium,,,
+/film/bruising-for-besos/,Bruising for Besos,2016.0,90.0,Adelina Anthony,Drama,,,,
+/film/code/,Code,2016.0,99.0,,"Science Fiction, Thriller, Mystery",,,,
+/film/coup-de-chance/,Coup de Chance,2023.0,96.0,Woody Allen,"Romance, Drama, Comedy","France, UK, USA",40995.0,8856.0,3.07
+/film/daytime-shooting-star/,Daytime Shooting Star,2017.0,119.0,Takehiko Shinjo,Romance,Japan,2626.0,473.0,3.03
+/film/dont-look-back/,Don't Look Back,1971.0,84.0,Lyudmil Kirkov,War,Bulgaria,,,
+/film/film:80033/,Hide and Seek,1996.0,63.0,Su Friedrich,"Drama, Documentary",USA,1704.0,560.0,3.95
+/film/first-winter/,First Winter,2012.0,91.0,Benjamin Dickinson,Drama,USA,,,
+/film/from-a-house-on-willow-street/,From a House on Willow Street,2016.0,90.0,Alastair Orr,Horror,South Africa,2848.0,574.0,2.15
+/film/g-funk/,G-Funk,2017.0,84.0,Karam Gill,Documentary,USA,306.0,59.0,3.49
+/film/girls-2007/,Girls,2007.0,79.0,Hanne Myren,,,,,
+/film/guardians-of-the-galaxy/,Guardians of the Galaxy,2014.0,121.0,James Gunn,"Adventure, Action, Science Fiction",USA,3595919.0,306419.0,3.87
+/film/hummingbird-2013/,Hummingbird,2013.0,100.0,Steven Knight,"Action, Thriller","USA, UK",23580.0,2868.0,2.79
+/film/imaginary-2024/,Imaginary,2024.0,104.0,Jeff Wadlow,"Horror, Mystery",USA,96044.0,33667.0,1.87
+/film/infini/,Infini,2015.0,110.0,Shane Abbess,"Horror, Thriller, Science Fiction",Australia,3097.0,467.0,2.64
+/film/jailer/,Jailer,2023.0,165.0,Nelson Dilipkumar,"Action, Comedy",India,46660.0,10662.0,3.2
+/film/jimmys-hall/,Jimmy's Hall,2014.0,106.0,Ken Loach,"Drama, History","UK, Ireland, France, Belgium",5907.0,705.0,3.45
+/film/lamour/,L'amour,1990.0,80.0,Philippe Faucon,,France,,,
+/film/meme/,Meme,2018.0,87.0,Sean Mannion,Drama,USA,,,
+/film/don/,Don,1978.0,166.0,Chandra Barot,"Comedy, Thriller, Action, Adventure, Crime",India,5338.0,725.0,3.66
+/film/getting-to-know-the-big-wide-world/,Getting to Know the Big Wide World,1980.0,79.0,Kira Muratova,Drama,USSR,1814.0,392.0,3.76
+/film/i-am-the-other-woman/,I Am the Other Woman,2006.0,104.0,Margarethe von Trotta,"Thriller, Drama",Germany,290.0,75.0,3.03
+/film/the-flying-dutchman/,The Flying Dutchman,2001.0,89.0,Robin P. Murray,"Thriller, Crime",USA,,,
+/film/the-supper/,The Supper,1992.0,90.0,Édouard Molinaro,"Drama, History",France,598.0,70.0,3.56
+/film/2012-ice-age/,2012: Ice Age,2011.0,91.0,"Travis Fort, Trey Stokes","Science Fiction, Action, Adventure",USA,2326.0,382.0,1.92
+/film/a-man-from-boulevard-des-capucines-2010/,A Man from Boulevard des Capucines,2010.0,110.0,Alla Surikova,Comedy,Russia,,,
+/film/alley-cat/,Alley Cat,1984.0,83.0,"Victor M. Ordonez, Al Valletta, Ed Palmos","Thriller, Action, Crime",USA,2465.0,822.0,2.87
+/film/aniceto/,Aniceto,2008.0,82.0,Leonardo Favio,"Drama, Music",Argentina,1715.0,542.0,3.53
+/film/animal-kingdom/,Animal Kingdom,2010.0,113.0,David Michôd,"Drama, Crime",Australia,42681.0,6384.0,3.74
+/film/derailed/,Derailed,2002.0,88.0,Bob Misiorowski,"Action, Thriller",USA,2323.0,420.0,2.01
+/film/ghosted/,Ghosted,2009.0,89.0,Monika Treut,"Mystery, Romance, Thriller, Drama",Germany,,,
+/film/going-the-distance/,Going the Distance,2004.0,93.0,Mark Griffiths,"Romance, Comedy",Canada,1458.0,288.0,2.82
+/film/heatwave/,Heatwave,1982.0,91.0,Phillip Noyce,Drama,Australia,410.0,117.0,3.37
+/film/heroes/,Heroes,2008.0,140.0,Samir Karnik,"Action, Adventure, Comedy",India,462.0,17.0,3.0
+/film/jack-and-jill/,Jack and Jill,2011.0,91.0,Dennis Dugan,"Comedy, Family",USA,215119.0,28481.0,1.64
+/film/live/,Live!,2007.0,96.0,Bill Guttentag,"Drama, Thriller",USA,1686.0,232.0,2.89
+/film/luck/,Luck,2009.0,130.0,Soham Shah,"Drama, Adventure, Action, Thriller",India,2349.0,192.0,2.87
+/film/monty-python-live-at-the-hollywood-bowl/,Monty Python Live at the Hollywood Bowl,1982.0,80.0,Terry Hughes,Comedy,"UK, USA",5332.0,645.0,3.83
+/film/silent-hill/,Silent Hill,2006.0,125.0,Christophe Gans,"Mystery, Horror","Canada, France, Japan",390227.0,79261.0,3.11
+/film/the-girl-with-the-dragon-tattoo-2011/,The Girl with the Dragon Tattoo,2011.0,158.0,David Fincher,"Crime, Mystery, Thriller","Sweden, USA",722946.0,101081.0,3.91
+/film/the-main-event/,The Main Event,1979.0,112.0,Howard Zieff,"Romance, Comedy",USA,1932.0,431.0,2.84
+/film/vinci/,Vinci,2004.0,108.0,Juliusz Machulski,"Crime, Comedy",Poland,7295.0,1198.0,3.56
+/film/whore/,Whore,1991.0,85.0,Ken Russell,"Drama, Comedy",USA,6420.0,1895.0,3.01
+/film/absolute-beginners/,Absolute Beginners,1986.0,108.0,Julien Temple,"Romance, Drama, Music",UK,3434.0,945.0,3.03
+/film/blitz/,Blitz,2011.0,97.0,Elliott Lester,"Action, Thriller, Crime","France, UK, USA",25338.0,2884.0,2.75
+/film/boy-a/,Boy A,2007.0,106.0,John Crowley,"Drama, Crime",UK,16012.0,2372.0,3.68
+/film/caligula/,Caligula,1979.0,156.0,Tinto Brass,"Drama, History","Italy, USA",36606.0,7969.0,2.82
+/film/damnation/,Damnation,1988.0,116.0,Béla Tarr,"Crime, Drama",Hungary,23129.0,5375.0,4.07
+/film/dorian-gray-2009/,Dorian Gray,2009.0,112.0,Oliver Parker,"Thriller, Fantasy, Drama",UK,110413.0,24802.0,2.73
+/film/emma/,Emma,1996.0,121.0,Douglas McGrath,"Drama, Romance, Comedy",USA,46985.0,9111.0,3.31
+/film/ghost-ship/,Ghost Ship,2002.0,91.0,Steve Beck,"Mystery, Horror, Thriller",USA,116528.0,22963.0,2.5
+/film/howard-the-duck/,Howard the Duck,1986.0,110.0,Willard Huyck,"Comedy, Adventure, Science Fiction",USA,61814.0,13668.0,2.22
+/film/moonraker/,Moonraker,1979.0,126.0,Lewis Gilbert,"Science Fiction, Thriller, Adventure, Action","France, UK, USA",113588.0,21700.0,2.88
+/film/oxygen/,Oxygen,1999.0,92.0,Richard Shepard,"Thriller, Drama, Mystery, Action, Crime",USA,1693.0,368.0,2.96
+/film/pale-rider/,Pale Rider,1985.0,115.0,Clint Eastwood,"Western, Drama",USA,50440.0,7469.0,3.64
+/film/poltergeist/,Poltergeist,1982.0,114.0,Tobe Hooper,Horror,USA,420327.0,71527.0,3.5
+/film/monsieur-aznavour/,Monsieur Aznavour,2024.0,134.0,"Grand Corps Malade, Mehdi Idir","Drama, History, Music","Belgium, France, Bulgaria",83511.0,18577.0,3.66
+/film/thomas/,Thomas,2008.0,73.0,Miika Soini,Drama,Finland,,,
+/film/hitman-agent-47/,Hitman: Agent 47,2015.0,96.0,Aleksander Bach,"Crime, Thriller, Action","UK, USA",48970.0,5651.0,2.19
+/film/la-frontiere/,La frontière,2017.0,20.0,Félix Lamarche,Documentary,,,,
+/film/rule-no-1/,Rule No. 1,2003.0,87.0,Oliver Ussing,"Drama, Comedy",Denmark,,,
+/film/the-aryans/,The Aryans,2014.0,92.0,Mo Asumang,"Documentary, Drama, Crime",Germany,,,
+/film/the-settlers/,The Settlers,2003.0,58.0,Ruth Walk,Documentary,Israel,,,
+/film/wild/,Wild,2014.0,115.0,Jean-Marc Vallée,Drama,USA,117542.0,16511.0,3.64
+/film/demekin/,Demekin,2017.0,116.0,Yoshitaka Yamaguchi,"Action, Adventure, Romance",Japan,,,
+/film/kill-em-all/,Kill 'em All,2012.0,86.0,Raimund Huber,"Thriller, Crime, Action",USA,337.0,108.0,2.94
+/film/mukta/,Mukta,1994.0,148.0,Jabbar Patel,,,,,
+/film/trash-2014/,Trash,2014.0,114.0,Stephen Daldry,"Adventure, Thriller, Crime, Mystery, Drama","Brazil, UK, Germany",14990.0,2484.0,3.43
+/film/volta/,Volta,2004.0,108.0,Wenn V. Deramas,"Comedy, Family, Action, Adventure",Philippines,1027.0,185.0,3.13
+/film/absolutely-anything/,Absolutely Anything,2015.0,85.0,Terry Jones,"Comedy, Science Fiction",UK,50703.0,8483.0,2.56
+/film/daedalus/,Daedalus,1991.0,99.0,Pepe Danquart,,Germany,,,
+/film/dont-be-afraid/,Don't Be Afraid,2011.0,90.0,Montxo Armendáriz,Drama,Spain,747.0,85.0,3.37
+/film/marauders-2016/,Marauders,2016.0,107.0,Steven C. Miller,"Thriller, Adventure, Crime, Action","Canada, USA",6902.0,1094.0,2.49
+/film/memo/,Memo,2004.0,86.0,Miloš Jovanović,Drama,Serbia and Montenegro,,,
+/film/mansour/,Mansour,2022.0,100.0,Siavash Sarmadi,,,269.0,18.0,3.22
+/film/me/,Me,2007.0,100.0,Rafa Cortés,Drama,Spain,,,
+/film/sacch/,Sacch,2019.0,,Zulfikar Sheikh,"Romance, Drama",,,,
+/film/scent-of-a-crime/,Scent of a Crime,1988.0,125.0,Antonio Isasi-Isasmendi,"Crime, Drama",Spain,,,
+/film/susan/,Susan,2018.0,98.0,Mahmoud Shoolizadeh,"Drama, War, Romance",UK,,,
+/film/uproar-2023/,Uproar,2023.0,110.0,"Paul Middleditch, Hamish Bennett","Drama, Comedy",New Zealand,7640.0,2428.0,3.6
+/film/boronia-boys/,Boronia Boys,2011.0,90.0,Timothy Spanos,"Drama, Comedy",Australia,,,
+/film/brava/,Brava,2017.0,91.0,Roser Aguilar,Drama,,,,
+/film/buko/,Buko,2022.0,112.0,Alice Nellis,"Drama, Comedy",Czechia,,,
+/film/fink/,Fink!,2005.0,92.0,Timothy Boyle,"Action, Adventure, Thriller",Australia,,,
+/film/gabin/,Gabin,2026.0,105.0,Maxence Voiseux,Documentary,"France, Germany, Switzerland",3877.0,1340.0,3.59
+/film/gaga/,GAGA,2022.0,111.0,Laha Mebow,Family,Taiwan,1270.0,321.0,3.62
+/film/langlois/,Langlois,1970.0,52.0,"Roberto Guerra, Eila Hershon",Documentary,,,,
+/film/lodi/,Lodi,2018.0,80.0,Tim Muñoz,Drama,Philippines,,,
+/film/loving-and-laughing/,Loving and Laughing,1971.0,96.0,John Sole,Comedy,Canada,,,
+/film/maly/,Mały,1970.0,85.0,Julian Dziedzina,Drama,Poland,,,
+/film/martian-land/,Martian Land,2015.0,90.0,Scott D. Wheeler,"Action, Adventure, Horror, Science Fiction",USA,260.0,49.0,2.58
+/film/noise/,Noise,2007.0,108.0,Matthew Saville,"Crime, Drama, Thriller",Australia,1348.0,270.0,3.44
+/film/overman/,Overman,2016.0,102.0,Seo Eun-young,"Romance, Drama",South Korea,,,
+/film/parasite-eve/,Parasite Eve,1997.0,120.0,Masayuki Ochiai,"Romance, Horror, Science Fiction",Japan,1430.0,449.0,3.15
+/film/private-manoeuvres/,Private Manoeuvres,1983.0,90.0,Tzvi Shissel,"Comedy, Romance","Germany, Israel",,,
+/film/protest/,Protest,2001.0,100.0,Masoud Kimiai,,Iran,500.0,10.0,3.08
+/film/punch-the-clock-2016/,Punch the Clock,2016.0,100.0,Santiago Dellape,"Science Fiction, Comedy",Brazil,,,
+/film/rams/,Rams,2015.0,93.0,Grímur Hákonarson,Drama,"Denmark, Iceland, Norway, Poland",14163.0,1871.0,3.73
+/film/roger-toupin-epicier-variete/,"Roger Toupin, épicier variété",2003.0,97.0,Benoît Pilon,Documentary,Canada,,,
+/film/rush/,Rush,1991.0,120.0,Lili Fini Zanuck,"Drama, Crime",USA,7598.0,1376.0,3.32
+/film/scanner/,Scanner,2016.0,109.0,Shusuke Kaneko,Mystery,Japan,,,
+/film/shut-in/,Shut In,2016.0,91.0,Farren Blackburn,"Thriller, Drama","Canada, France, USA",11278.0,1921.0,2.23
+/film/slayground/,Slayground,1984.0,84.0,Terry Bedford,"Thriller, Action, Crime",UK,593.0,225.0,2.93
+/film/stealth/,Stealth,2005.0,121.0,Rob Cohen,Science Fiction,USA,18387.0,1801.0,2.27
+/film/tapetenwechsel/,Tapetenwechsel,1984.0,84.0,Gabriela Zerhau,Comedy,,,,
+/film/the-forest/,The Forest,1982.0,85.0,Don Jones,Horror,USA,2137.0,643.0,2.29
+/film/the-forest-2016/,The Forest,2016.0,93.0,Jason Zada,"Thriller, Mystery, Horror",USA,59606.0,7639.0,2.09
+/film/transmorphers-fall-of-man/,Transmorphers: Fall of Man,2009.0,90.0,Scott D. Wheeler,"Adventure, Action, Science Fiction",USA,551.0,133.0,2.35
+/film/underexposure/,Underexposure,2005.0,65.0,Oday Rasheed,Documentary,Iraq,,,
+/film/volume/,Volume,2012.0,27.0,Mahalia Belo,Drama,UK,,,
+/film/we-still-kill-the-old-way-2014/,We Still Kill the Old Way,2014.0,94.0,Sacha Bennett,Crime,UK,1397.0,315.0,2.73
+/film/what-we-do-in-the-shadows/,What We Do in the Shadows,2014.0,86.0,"Jemaine Clement, Taika Waititi","Horror, Comedy","New Zealand, USA",665304.0,117858.0,4.12
+/film/a-long-way-down/,A Long Way Down,2014.0,96.0,Pascal Chaumeil,"Comedy, Drama","UK, Germany",16590.0,2049.0,3.0
+/film/agua/,Agua,2015.0,17.0,Manuel Eyzaguirre,,Peru,,,
+/film/amazing-grace/,Amazing Grace,1974.0,99.0,Stan Lathan,Comedy,USA,,,
+/film/an-awfully-big-adventure/,An Awfully Big Adventure,1995.0,113.0,Mike Newell,"Drama, Comedy, Romance",UK,3074.0,901.0,2.63
+/film/and-then-came-bumbo/,And Then Came Bumbo...,1984.0,78.0,Nadezhda Kosheverova,"Drama, Family",USSR,,,
+/film/asura/,Asura,2012.0,76.0,Keiichi Sato,"History, Horror, Animation, Drama",Japan,1706.0,225.0,3.31
+/film/at-ellens-age/,At Ellen’s Age,2010.0,97.0,Pia Marais,Drama,Germany,,,
+/film/azar/,Azar,2017.0,93.0,Mohammad Hamzei,Drama,Iran,,,
+/film/cal/,Cal,1984.0,102.0,Pat O'Connor,"Romance, Drama, Thriller","Ireland, UK",985.0,189.0,3.34
+/film/calle-santa-fe/,Calle Santa Fe,2007.0,163.0,Carmen Castillo,Documentary,"Chile, France",201.0,44.0,3.66
+/film/claustrophobia/,Claustrophobia,2003.0,79.0,Mark Tapio Kines,"Horror, Thriller",USA,,,
+/film/colkatay-columbus/,Colkatay Columbus,2016.0,126.0,Saurav Palodhi,"Comedy, Drama, Fantasy",India,,,
+/film/cooties/,Cooties,2014.0,88.0,"Cary Murnion, Jonathan Milott","Horror, Thriller, Comedy, Science Fiction, Action",USA,49869.0,12437.0,2.79
+/film/cremaster-2/,Cremaster 2,1999.0,79.0,Matthew Barney,"Western, Fantasy, Drama",USA,2339.0,564.0,3.54
+/film/demain-2008/,Demain,2008.0,100.0,Maxime Giroux,Drama,Canada,,,
+/film/diplomacy/,Diplomacy,2014.0,84.0,Volker Schlöndorff,"War, History, Drama","France, Germany",3866.0,378.0,3.53
+/film/doin-time/,Doin' Time,1985.0,81.0,George Mendeluk,Comedy,USA,,,
+/film/epic/,Epic,2013.0,102.0,Chris Wedge,"Animation, Adventure, Family, Fantasy",USA,179613.0,22558.0,3.14
+/film/gala/,Gala,2003.0,105.0,Sílvia Munt,,Spain,,,
+/film/i-hate-love/,I Hate Love,1997.0,128.0,Laurence Ferreira Barbosa,"Romance, Drama",France,,,
+/film/immortalite-derniere-frontiere/,"Immortalité, Dernière Frontière",2016.0,91.0,Sylvie Blum,"Science Fiction, Documentary",France,,,
+/film/it-happened-near-the-sea/,It Happened Near the Sea,1989.0,97.0,Ayan Shakhmaliyeva,Drama,USSR,,,
+/film/jung/,Jung,2000.0,147.0,Sanjay Gupta,Action,,,,
+/film/life-according-to-nino/,Life according to Nino,2014.0,77.0,Simone van Dusseldorp,"Family, Drama",Netherlands,,,
+/film/malraux-tu-metonnes/,"Malraux, the Daring Dreamer",2001.0,179.0,Michèle Rosier,Drama,,,,
+/film/south-beach/,South Beach,1993.0,93.0,"Fred Williamson, Alain Zaloum","Action, Thriller, Crime",USA,403.0,154.0,2.91
+/film/the-holcroft-covenant/,The Holcroft Covenant,1985.0,112.0,John Frankenheimer,"Drama, Thriller, Action",UK,2427.0,552.0,2.85
+/film/the-lawyers/,The Lawyers,2009.0,92.0,Birgit Schulz,Documentary,Germany,,,
+/film/thief/,Thief,1981.0,123.0,Michael Mann,"Thriller, Crime, Drama",USA,254690.0,86877.0,4.07
+/film/desolation-sound/,Desolation Sound,2005.0,101.0,Scott Weber,"Drama, Thriller",Canada,,,
+/film/gold/,Gold,1974.0,120.0,Peter R. Hunt,"Thriller, Action, Adventure",UK,1572.0,348.0,2.94
+/film/norikos-dinner-table/,Noriko's Dinner Table,2005.0,159.0,Sion Sono,"Drama, Thriller",Japan,15008.0,3561.0,3.85
+/film/1918/,1918,1985.0,94.0,Ken Harrison,"War, Drama",USA,,,
+/film/1939/,1939,1989.0,193.0,Göran Carmback,"Drama, War",Sweden,600.0,97.0,3.39
+/film/1986/,1986,2019.0,77.0,Lothar Herzog,Drama,"Belarus, Germany",,,
+/film/airplane-mode-2020/,Airplane Mode,2020.0,96.0,César Rodrigues,"Drama, Romance, Comedy",Brazil,31134.0,4250.0,1.99
+/film/flex-is-kings/,Flex Is Kings,2013.0,83.0,"Deidre Schoo, Michael Beach Nichols",Documentary,,,,
+/film/herbert/,Herbert,2016.0,6.0,Case Esparros,Drama,,,,
+/film/kuso/,Kuso,2017.0,94.0,Flying Lotus,"Drama, Horror, Comedy, Animation, Fantasy",USA,7132.0,2660.0,2.84
+/film/pataki/,Pataki,2017.0,142.0,Manju Swaraj,"Drama, Comedy, Action",India,,,
+/film/thank-you-for-bombing/,Thank You for Bombing,2015.0,100.0,Barbara Eder,Drama,Austria,,,
+/film/the-humans/,The Humans,2021.0,106.0,Stephen Karam,Drama,USA,54814.0,15677.0,3.34
+/film/barbie/,Barbie,2023.0,114.0,Greta Gerwig,"Comedy, Fantasy, Adventure","UK, USA",6383716.0,1240313.0,3.66
+/film/black-47/,Black '47,2018.0,100.0,Lance Daly,Drama,"Belgium, Ireland, Luxembourg",9325.0,1866.0,3.4
+/film/echoes-of-the-past/,Echoes of the Past,2021.0,99.0,Nicholas Dimitropoulos,Drama,Greece,531.0,77.0,3.27
+/film/libas-jako-dabel/,Líbáš jako ďábel,2012.0,113.0,Marie Poledňáková,Comedy,"Czechia, Morocco, Slovakia",243.0,36.0,3.17
+/film/spike-island/,Spike Island,2012.0,105.0,Mat Whitecross,"Comedy, Music, Drama",UK,14531.0,4630.0,3.46
+/film/into-the-badlands/,Into the Badlands,1991.0,89.0,Sam Pillsbury,"Horror, TV Movie, Western",USA,696.0,44.0,3.42
+/film/the-vourdalak/,The Vourdalak,2023.0,91.0,Adrien Beau,"Drama, Horror, Fantasy",France,34918.0,13793.0,3.68
+/film/castello/,Castello,2006.0,110.0,Bade Hj. Azmi,Action,,,,
+/film/grotto/,Grotto,2015.0,93.0,Micol Pallucca,"Adventure, Family, Fantasy",Italy,,,
+/film/hennessy/,Hennessy,1975.0,103.0,Don Sharp,"Drama, Action, Thriller","UK, USA",993.0,276.0,3.25
+/film/kina/,Kina,2019.0,32.0,Tobias Gundorff Boesen,,Denmark,,,
+/film/kivalina/,Kivalina,2016.0,64.0,Gina Abatemarco,Documentary,USA,,,
+/film/make/,Make,2016.0,82.0,Christian Schultz,Documentary,USA,,,
+/film/one-dark-night/,One Dark Night,1982.0,94.0,Tom McLoughlin,Horror,USA,7343.0,2237.0,2.86
+/film/the-edge-of-the-blade/,The Edge of the Blade,2023.0,101.0,Vincent Perez,"Drama, History",France,3217.0,620.0,3.21
+/film/theatre-of-war/,Theatre of War,2018.0,73.0,Lola Arias,Documentary,"Germany, Argentina, Spain",1878.0,450.0,3.58
+/film/33333/,33.333: Η Οδύσσεια Του Νίκου Καζαντζάκη,2016.0,90.0,Menios Karayannis,Documentary,"USA, Greece, Sweden",,,
+/film/cosi/,Cosi,1996.0,102.0,Mark Joffe,"Comedy, Romance, Drama",Australia,1900.0,510.0,3.31
+/film/hawkeye/,Hawkeye,1988.0,88.0,"George Chung, Leo Fong",Action,USA,306.0,115.0,3.01
+/film/highwater/,Highwater,2009.0,90.0,,Documentary,,,,
+/film/more-than-a-movie/,More Than a Movie,2017.0,100.0,Askar Bissembin,Comedy,Kazakhstan,,,
+/film/the-killer-of-dolls/,The Killer of Dolls,1975.0,103.0,Miguel Madrid,"Horror, Mystery",Spain,1768.0,560.0,3.36
+/film/tow/,Tow,2022.0,86.0,Vanessa Alexander,"Horror, Thriller",USA,362.0,133.0,2.53
+/film/7291/,7291,2024.0,123.0,Juanjo Castro,Documentary,Spain,225.0,79.0,3.57
+/film/journal-intime-des-affaires-en-cours/,Journal intime des affaires en cours,1998.0,113.0,Philippe Harel,,,,,
+/film/the-little-church-that-could/,The Little Church That Could,2022.0,13.0,James Newhook,"History, Documentary",Canada,,,
+/film/2073/,2073,2024.0,83.0,Asif Kapadia,"Science Fiction, Drama, Thriller","UK, USA",9353.0,3862.0,2.44
+/film/timecop/,Timecop,1994.0,98.0,Peter Hyams,"Thriller, Science Fiction, Action","USA, Japan",49862.0,9713.0,2.89
+/film/silva/,Silva,1981.0,147.0,Yan Frid,"Comedy, Romance, Music, TV Movie",USSR,,,
+/film/vital-signs-2009/,Vital Signs,2009.0,88.0,Sophie Deraspe,Drama,Canada,,,
+/film/theodore-rex/,Theodore Rex,1995.0,92.0,Jonathan R. Betuel,"Comedy, Family, Science Fiction, Fantasy",USA,6615.0,1857.0,1.77
+/film/divine/,Divine,1975.0,86.0,Dominique Delouche,Comedy,France,,,
+/film/kill-me/,Kill Me,2012.0,91.0,Emily Atef,Drama,"France, Germany, Switzerland",,,
+/film/perfect-opposites/,Perfect Opposites,2004.0,90.0,Matt Cooper,"Romance, Comedy, Drama",USA,292.0,53.0,3.04
+/film/the-debut-1977/,The Debut,1977.0,94.0,Nouchka van Brakel,"Drama, Romance",Netherlands,626.0,166.0,3.36
+/film/baran/,Baran,2001.0,90.0,Majid Majidi,"Romance, Drama",Iran,6079.0,949.0,3.82
+/film/rondo/,Rondo,2012.0,93.0,Olivier van Malderghem,Drama,Belgium,,,
+/film/the-champions/,The Champions,1983.0,91.0,Brandy Yuen Jan-Yeung,"Comedy, Action",Hong Kong,647.0,224.0,3.45
+/film/butterflies-are-free/,Butterflies Are Free,1972.0,109.0,Milton Katselas,"Comedy, Romance",USA,3544.0,794.0,3.56
+/film/convoy/,Convoy,1978.0,112.0,Sam Peckinpah,"Drama, Comedy, Action",USA,15222.0,3342.0,3.21
+/film/france-boutique/,France Boutique,2003.0,95.0,Tonie Marshall,Comedy,France,281.0,13.0,3.05
+/film/kingpin/,Kingpin,1996.0,114.0,"Bobby Farrelly, Peter Farrelly",Comedy,USA,65247.0,8865.0,3.32
+/film/resident-evil/,Resident Evil,2002.0,100.0,Paul W. S. Anderson,"Action, Science Fiction, Horror","Canada, France, Germany, UK",366964.0,70737.0,2.93
+/film/shopping/,Shopping,1994.0,105.0,Paul W. S. Anderson,"Drama, Action, Crime",UK,3489.0,993.0,3.16
+/film/tape/,Tape,2001.0,87.0,Richard Linklater,Drama,USA,26814.0,7451.0,3.65
+/film/transmorphers/,Transmorphers,2007.0,86.0,Leigh Scott,"Science Fiction, Action, Adventure",USA,1898.0,424.0,1.51
+/film/expect-the-unexpected/,Expect the Unexpected,1998.0,90.0,Patrick Yau Tat-chi,"Crime, Action",Hong Kong,1374.0,311.0,3.59
+/film/guts/,Guts,1999.0,90.0,Ron Termaat,Comedy,Netherlands,,,
+/film/pieta/,Pieta,2012.0,104.0,Kim Ki-duk,Drama,South Korea,18466.0,2356.0,3.6
+/film/south-of-new-york/,South of New York,2010.0,83.0,Elena Bonelli,,,,,
+/film/medal-of-honor/,Medal of Honor,2009.0,104.0,Călin Peter Netzer,Drama,"Romania, Germany",314.0,8.0,3.52
+/film/gang-of-four/,Gang of Four,1989.0,160.0,Jacques Rivette,"Mystery, Drama","France, Switzerland",3523.0,822.0,3.98
+/film/2012/,2012,2009.0,158.0,Roland Emmerich,"Adventure, Action, Science Fiction",USA,525613.0,44796.0,2.64
+/film/day-of-the-dead/,Day of the Dead,1985.0,101.0,George A. Romero,"Mystery, Drama, Horror",USA,123641.0,29428.0,3.77
+/film/fargo/,Fargo,1996.0,98.0,Joel Coen,"Crime, Comedy, Drama, Thriller","UK, USA",1557406.0,310868.0,4.12
+/film/the-best-man-2005/,The Best Man,2005.0,96.0,Stefan Schwartz,"Comedy, Romance","Germany, Hungary, UK, USA",559.0,74.0,3.1
+/film/odipussi/,Ödipussi,1988.0,88.0,Loriot,Comedy,Germany,4857.0,367.0,3.56
+/film/the-legend-of-the-7-golden-vampires/,The Legend of the 7 Golden Vampires,1974.0,89.0,"Roy Ward Baker, Chang Cheh","Action, Horror","Hong Kong, UK",8347.0,2573.0,3.01
+/film/time-traveller-the-girl-who-leapt-through-time/,Time Traveller: The Girl Who Leapt Through Time,2010.0,122.0,Masaaki Taniguchi,"Romance, Science Fiction, Drama",Japan,1493.0,232.0,3.41
+/film/tins/,Tins,2007.0,112.0,Egor Konchalovsky,Action,Russia,,,
+/film/twelve-chairs/,Twelve Chairs,2004.0,198.0,Ulrike Ottinger,Comedy,Germany,,,
+/film/affinity/,Affinity,2008.0,94.0,Tim Fywell,"Mystery, Drama, Romance, Thriller","Canada, Romania, UK",856.0,202.0,3.05
+/film/bebes-kids/,Bebe's Kids,1992.0,73.0,Bruce W. Smith,"Animation, Comedy",USA,6295.0,1422.0,3.14
+/film/bite-me/,Bite Me!,2004.0,85.0,Brett Piper,"Comedy, Horror",USA,374.0,145.0,2.99
+/film/bone/,Bone,1972.0,95.0,Larry Cohen,"Comedy, Thriller",USA,4393.0,1427.0,3.67
+/film/clean-sweep/,Clean Sweep,2001.0,90.0,Oded Davidoff,"Drama, Comedy, Crime",Israel,,,
+/film/deep-throat-part-ii/,Deep Throat Part II,1974.0,88.0,Joseph W. Sarno,"Science Fiction, Comedy",USA,300.0,99.0,2.77
+/film/devil-girl/,Devil Girl,2007.0,83.0,Howie Askins,"Horror, Comedy",USA,,,
+/film/duet/,Duet,1994.0,156.0,K. Balachander,"Comedy, Drama, Family",India,252.0,42.0,3.29
+/film/extra-ordinary-barry/,Extra Ordinary Barry,2008.0,107.0,,Comedy,,,,
+/film/lorry/,Lorry,1980.0,106.0,Bharathan,"Drama, Romance",India,,,
+/film/mast/,Mast,1999.0,150.0,Ram Gopal Varma,"Fantasy, Drama, Romance",India,288.0,29.0,3.13
+/film/mentor/,Mentor,2006.0,92.0,David Langlitz,Drama,USA,,,
+/film/national-lampoons-last-resort/,National Lampoon's Last Resort,1994.0,93.0,Rafal Zielinski,Comedy,"Canada, USA",582.0,91.0,2.48
+/film/pandemonium/,Pandemonium,1982.0,82.0,Alfred Sole,"Mystery, Comedy, Horror",USA,2391.0,834.0,2.69
+/film/pk/,PK,2014.0,153.0,Rajkumar Hirani,"Comedy, Science Fiction, Drama",India,106919.0,9462.0,3.85
+/film/saturday-sunday-and-monday/,"Saturday, Sunday and Monday",1990.0,119.0,Lina Wertmüller,"Comedy, Drama",Italy,214.0,22.0,3.49
+/film/troy/,Troy,2004.0,163.0,Wolfgang Petersen,"Adventure, Action","UK, USA",816437.0,130418.0,3.52
+/film/vanechka/,Vanechka,2007.0,104.0,Elena Nikolaeva,"Romance, Drama",Russia,,,
+/film/waves-1982/,Waves,1982.0,92.0,Annette Apon,Drama,Netherlands,,,
+/film/when-a-killer-calls/,When a Killer Calls,2006.0,91.0,Peter Mervis,"Mystery, Crime, Horror",USA,233.0,66.0,2.78
+/film/xxx/,xXx,2002.0,124.0,Rob Cohen,"Action, Crime, Thriller, Drama, Adventure",USA,99720.0,8052.0,2.57
+/film/21-jump-street/,21 Jump Street,2012.0,109.0,"Phil Lord, Christopher Miller","Crime, Action, Comedy",USA,1581354.0,224835.0,3.65
+/film/a-fine-romance/,A Fine Romance,1991.0,97.0,Gene Saks,Comedy,Italy,,,
+/film/baraj/,Baraj,1977.0,92.0,Orhan Aksoy,"Crime, Thriller, Drama",Turkey,265.0,14.0,3.3
+/film/cover/,Cover,2007.0,98.0,Bill Duke,"Drama, Crime, Mystery",,,,
+/film/cthulhu/,Cthulhu,2007.0,100.0,Dan Gildark,"Thriller, Horror",USA,1926.0,633.0,2.85
+/film/desert-thunder/,Desert Thunder,1998.0,90.0,Jim Wynorski,Action,USA,,,
+/film/endurance/,Endurance,1998.0,83.0,"Leslie Woodhead, Bud Greenspan","Drama, Documentary","Germany, UK, USA",,,
+/film/f/,F,2010.0,79.0,Johannes Roberts,"Horror, Thriller",UK,1775.0,395.0,2.5
+/film/five-minutes-of-heaven/,Five Minutes of Heaven,2009.0,89.0,Oliver Hirschbiegel,"Thriller, Drama, Crime","UK, Ireland",2999.0,299.0,3.31
+/film/franz/,Franz,1972.0,91.0,Jacques Brel,"Drama, Romance","France, Belgium",,,
+/film/going-private/,Going Private,2006.0,96.0,Stina Werenfels,Drama,Switzerland,,,
+/film/haunted-castle/,Haunted Castle,2001.0,38.0,Ben Stassen,"Horror, Thriller, Animation",Belgium,,,
+/film/hurricane/,Hurricane,1979.0,120.0,Jan Troell,"Drama, Action, Romance",USA,282.0,50.0,2.95
+/film/in-gold-we-trust/,In Gold We Trust,2010.0,100.0,Éric Besnard,Adventure,France,302.0,20.0,2.93
+/film/madhouse/,Madhouse,1974.0,92.0,Jim Clark,"Horror, Mystery","UK, USA",7518.0,2091.0,3.25
+/film/martial-law/,Martial Law,1990.0,89.0,Steve Cohen,"Crime, Action, Drama",USA,3217.0,1016.0,2.73
+/film/milan/,Milan,2004.0,130.0,Olivia M. Lamasan,"Drama, Romance",Philippines,1721.0,799.0,3.45
+/film/night-bus/,Night Bus,2007.0,105.0,Davide Marengo,"Crime, Drama, Comedy","Italy, Poland",325.0,30.0,3.33
+/film/nina/,Nina,2004.0,85.0,Heitor Dhalia,"Drama, Thriller",Brazil,1797.0,398.0,3.41
+/film/richard-iii-1995/,Richard III,1995.0,104.0,Richard Loncraine,"War, Drama",UK,13071.0,2719.0,3.67
+/film/street-smart/,Street Smart,1987.0,97.0,Jerry Schatzberg,"Drama, Thriller, Crime",USA,5154.0,1369.0,3.27
+/film/strings/,Strings,2004.0,88.0,Anders Rønnow Klarlund,"Fantasy, Animation, Adventure, Drama","Denmark, Sweden, Norway, UK",2098.0,379.0,3.61
+/film/thr3e/,Thr3e,2006.0,101.0,Robby Henson,"Thriller, Horror",USA,798.0,111.0,2.64
+/film/the-sense-of-an-ending/,The Sense of an Ending,2017.0,108.0,Ritesh Batra,"Mystery, Drama",UK,4842.0,814.0,3.12
+/film/totem-the-return-of-the-gpsgolox-pole/,Totem: The Return of the G'psgolox Pole,2003.0,70.0,Gil Cardinal,Documentary,Canada,,,
+/film/when-i-will-be-dictator/,When I Will Be Dictator,2013.0,90.0,Yaël André,Documentary,Belgium,,,
+/film/ai-rising/,A.I. Rising,2018.0,85.0,Lazar Bodroža,"Drama, Romance, Science Fiction","Serbia, USA",1662.0,340.0,2.35
+/film/angelas-war/,Angela's War,1984.0,97.0,Eija-Elina Bergholm,"Romance, Drama","Germany, Finland, Sweden",,,
+/film/ayah/,Ayah,1973.0,111.0,Amin Kertarahardja,Drama,Indonesia,,,
+/film/ballistic/,Ballistic,2008.0,95.0,Lawrence Ah Mon,"Thriller, Action",Taiwan,,,
+/film/barefoot-at-dawn/,Barefoot at Dawn,2017.0,114.0,Francis Leclerc,Drama,Canada,277.0,34.0,3.31
+/film/bilibid-boys/,Bilibid Boys,1981.0,117.0,Ishmael Bernal,"Drama, Action",Philippines,,,
+/film/chong/,Blue – Chong,2000.0,54.0,Sang-il Lee,"Comedy, Drama",Japan,,,
+/film/denis/,Denis,2013.0,85.0,Lionel Bailliu,Comedy,France,222.0,12.0,2.96
+/film/elevation/,Elevation,2024.0,91.0,George Nolfi,"Action, Thriller, Science Fiction",USA,50263.0,14877.0,2.27
+/film/extortion/,Extortion,2017.0,108.0,Phil Volken,"Adventure, Drama, Thriller, Action, Crime",USA,2874.0,426.0,2.74
+/film/garcia/,García,2010.0,97.0,José Luis Rugeles,"Drama, Comedy","Brazil, Colombia",663.0,125.0,3.33
+/film/garrison/,Garrison,2008.0,101.0,Kerry Valderrama,"Drama, Thriller",,,,
+/film/gintama/,Gintama,2017.0,130.0,Yuichi Fukuda,"Science Fiction, Comedy, Action",Japan,4376.0,696.0,3.32
+/film/graceland/,Graceland,2012.0,84.0,Ron Morales,Drama,Philippines,736.0,124.0,3.46
+/film/happiness-is-a-sad-song/,Happiness is a Sad Song,2004.0,90.0,François Delisle,Drama,Canada,,,
+/film/in-the-name-of-the-devil/,In the Name of the Devil,2011.0,112.0,Barbara Sass,Drama,Poland,,,
+/film/la-riviere-2023/,La Rivière,2023.0,104.0,Dominique Marchais,Documentary,France,459.0,105.0,3.51
+/film/lean-on-pete/,Lean on Pete,2017.0,121.0,Andrew Haigh,"Drama, Western, Adventure",UK,24632.0,5456.0,3.77
+/film/let-her-out/,Let Her Out,2016.0,89.0,Cody Calahan,Horror,Canada,1507.0,363.0,2.57
+/film/manor/,Manor,2016.0,83.0,"Martin Fournier, Pier-Luc Latulippe",Documentary,Canada,,,
+/film/manu/,Manu,2018.0,182.0,Phanindra Narsetti,"Mystery, Romance, Thriller",India,558.0,111.0,3.42
+/film/me-and-my-little-sister/,Me and My Little Sister,2016.0,68.0,Suvi West,Documentary,"Finland, Norway",,,
+/film/nefarious/,Nefarious,2008.0,85.0,Michael Knighton,Thriller,"UK, USA, Netherlands",,,
+/film/phils-camino/,Phil's Camino,2016.0,27.0,,,,,,
+/film/quigley/,Quigley,2003.0,89.0,William Byron Hillman,"Fantasy, Comedy, Family",USA,1970.0,1136.0,2.04
+/film/raus/,Raus,2018.0,101.0,Philipp Hirsch,Drama,Germany,218.0,28.0,3.12
+/film/ravel/,Ravel,1987.0,103.0,Larry Weinstein,"Documentary, Music",Canada,,,
+/film/ser/,Ser,2010.0,94.0,Carolina Duarte,"Family, Romance, Drama",Mexico,,,
+/film/south-sea-storm/,South Sea Storm,1991.0,84.0,Nurhadie Irawan,Action,,,,
+/film/the-frost/,The Frost,2009.0,103.0,Ferran Audí,Drama,,,,
+/film/the-pod-generation/,The Pod Generation,2023.0,110.0,Sophie Barthes,"Comedy, Science Fiction, Romance","Belgium, France, UK, USA, Liechtenstein",23224.0,6836.0,2.72
+/film/the-radio-station/,The Radio Station,1979.0,113.0,Rikard Ljarja,"Drama, War",Albania,,,
+/film/the-way-of-the-tiger/,The Way of the Tiger,1973.0,85.0,Li Kuan-Chang,"Drama, Action",Taiwan,,,
+/film/indian-summer/,Indian Summer,1993.0,97.0,Mike Binder,"Drama, Comedy","Canada, USA",4095.0,1057.0,3.14
+/film/restaurant/,Restaurant,1998.0,107.0,Eric Bross,Drama,USA,716.0,254.0,3.14
+/film/the-fields/,The Fields,2011.0,100.0,"Tom Mattera, David Mazzoni","Thriller, Mystery, Drama, Horror, Crime",USA,569.0,169.0,2.73
+/film/thotta/,Thotta,2008.0,143.0,Selva,Romance,India,,,
+/film/war-room/,War Room,2015.0,120.0,Alex Kendrick,Drama,USA,9989.0,1663.0,2.93
+/film/after-the-reality/,After the Reality,2016.0,85.0,David Anderson,"Drama, Comedy, Family",USA,,,
+/film/among-us/,Among Us,2010.0,94.0,Johan Brisinger,Drama,Sweden,,,
+/film/asian-school-girls/,Asian School Girls,2014.0,90.0,Lawrence Silverstein,"Thriller, Action",USA,464.0,141.0,2.58
+/film/awe/,Awe!,2018.0,115.0,Prasanth Varma,"Romance, Action, Drama",India,6699.0,545.0,3.42
+/film/bien/,+ bien,2001.0,104.0,Eduardo Capilla,,Argentina,428.0,240.0,3.11
+/film/borga/,Borga,2021.0,104.0,York-Fabian Raabe,Drama,"Germany, Ghana",378.0,58.0,3.36
+/film/broken-lines/,Broken Lines,2008.0,97.0,Sallie Aprahamian,"Drama, Romance",UK,,,
+/film/canes/,Canes,2006.0,90.0,Michael Bafaro,Horror,Canada,,,
+/film/cat-sticks/,Cat Sticks,2019.0,94.0,Ronny Sen,Drama,India,1061.0,274.0,3.54
+/film/causality/,Causality,2021.0,114.0,Marcelo Politano,Thriller,Argentina,739.0,236.0,2.72
+/film/chime/,Chime,2024.0,45.0,Kiyoshi Kurosawa,"Thriller, Horror",Japan,59904.0,20348.0,3.61
+/film/cholo/,Cholo,1972.0,95.0,Bernardo Batievsky,,Peru,,,
+/film/come/,Come,1987.0,65.0,Piro Milkani,Drama,Albania,,,
+/film/dark-adaptation/,Dark Adaptation,2016.0,14.0,Chris Gehman,,Canada,,,
+/film/darling-2017/,Darling,2017.0,102.0,Birgitte Stærmose,Drama,Denmark,205.0,23.0,3.3
+/film/erotique/,Erotique,1994.0,118.0,"Clara Law, Lizzie Borden, Ana Maria Magalhães, Monika Treut",Drama,"Germany, USA, Brazil, Hong Kong",,,
+/film/extase/,Extase,2009.0,67.0,Cheyenne Carron,Drama,France,,,
+/film/felix/,Felix,1988.0,82.0,"Margarethe von Trotta, Christel Buschmann, Helke Sander, Helma Sanders-Brahms",Comedy,Germany,,,
+/film/four-days/,Four Days,1999.0,92.0,Curtis Wehrfritz,Drama,Canada,,,
+/film/gull/,Gull,2020.0,75.0,Kim Mi-jo,Drama,South Korea,235.0,62.0,3.45
+/film/horror-stories/,Horror Stories,2012.0,108.0,"Kim Sun, Min Kyu-dong, Kim Gok, Jung Bum-shik, Hong Ji-young, Lim Dae-wung","Thriller, Horror",South Korea,1385.0,218.0,2.96
+/film/impolite/,Impolite,1992.0,98.0,David Hauka,"Thriller, Mystery",Canada,,,
+/film/into-the-dark/,Into the Dark,2012.0,84.0,Thomas Wangsmo,Drama,Norway,,,
+/film/kaka/,Kaka,2021.0,115.0,G.B. Sampedro,Comedy,Philippines,,,
+/film/karolina/,Karolina,2014.0,102.0,Dariusz Regucki,"Drama, History",Poland,,,
+/film/liz/,Liz,1976.0,99.0,Paul Gerber,Drama,Sweden,,,
+/film/mark/,Mark,2009.0,70.0,Mike Hoolboom,Documentary,Canada,,,
+/film/munch/,Munch,2023.0,101.0,Henrik Martin Dahlsbakken,"Drama, History",Norway,2607.0,662.0,3.09
+/film/rei/,Rei,2024.0,189.0,Toshihiko Tanaka,Drama,Japan,,,
+/film/roa/,Roa,2013.0,91.0,Andrés Baiz,Drama,Colombia,411.0,61.0,3.38
+/film/saint-laurent/,Saint Laurent,2014.0,150.0,Bertrand Bonello,Drama,"Belgium, France",14950.0,1892.0,3.32
+/film/salvo/,Salvo,2013.0,110.0,"Fabio Grassadonia, Antonio Piazza","Thriller, Drama","France, Italy",653.0,91.0,3.22
+/film/selma/,Selma,2014.0,128.0,Ava DuVernay,"History, Drama","UK, USA",117420.0,12103.0,3.79
+/film/shady-business/,Shady Business,1981.0,96.0,Vlastimir Radovanović,"Drama, Comedy",Yugoslavia,,,
+/film/spare-parts/,Spare Parts,2003.0,87.0,Damjan Kozole,Drama,Slovenia,,,
+/film/still-the-water/,Still the Water,2014.0,121.0,Naomi Kawase,"Drama, Romance","Japan, France, Spain",6990.0,1323.0,3.62
+/film/the-city-that-sold-america/,The City that Sold America,2018.0,67.0,Ky Dickens,Documentary,USA,,,
+/film/the-dreamed-ones/,The Dreamed Ones,2016.0,89.0,Ruth Beckermann,Documentary,Austria,769.0,139.0,3.51
+/film/the-pass-2016/,The Pass,2016.0,87.0,Ben A. Williams,"Drama, Romance",UK,4978.0,1108.0,2.85
+/film/the-ultimate-life/,The Ultimate Life,2013.0,105.0,Michael Landon Jr.,"Drama, Romance",,922.0,180.0,2.97
+/film/lady-chatterleys-lover/,Lady Chatterley's Lover,1981.0,104.0,Just Jaeckin,"Drama, Romance","France, Germany, UK",1820.0,399.0,2.69
+/film/robocop/,RoboCop,1987.0,102.0,Paul Verhoeven,"Action, Thriller, Science Fiction",USA,460126.0,84261.0,3.91
+/film/rules-of-engagement/,Rules of Engagement,2000.0,127.0,William Friedkin,"War, Thriller, Drama","USA, Germany, UK",18439.0,1795.0,3.03
+/film/saw/,Saw,2004.0,103.0,James Wan,"Crime, Mystery, Horror",USA,1313317.0,257783.0,3.69
+/film/society/,Society,1989.0,100.0,Brian Yuzna,"Comedy, Horror, Mystery",USA,91291.0,31511.0,3.48
+/film/spider-man-2/,Spider-Man 2,2004.0,127.0,Sam Raimi,"Action, Science Fiction, Adventure",USA,2764223.0,304250.0,3.95
+/film/the-adventurer-the-curse-of-the-midas-box/,The Adventurer: The Curse of the Midas Box,2013.0,99.0,Jonathan Newman,"Adventure, Family, Fantasy","Belgium, UK, Spain",2497.0,589.0,2.54
+/film/the-fast-and-the-furious-tokyo-drift/,The Fast and the Furious: Tokyo Drift,2006.0,104.0,Justin Lin,"Crime, Action, Thriller","Germany, USA",889456.0,138523.0,3.43
+/film/the-guard/,The Guard,2011.0,96.0,John Michael McDonagh,"Crime, Thriller, Comedy, Action","Ireland, UK, USA",66832.0,8672.0,3.7
+/film/the-order/,The Order,2001.0,89.0,Sheldon Lettich,"Action, Comedy, Adventure","Aruba, USA",3313.0,686.0,2.35
+/film/the-parent-trap-1998/,The Parent Trap,1998.0,128.0,Nancy Meyers,"Family, Romance, Comedy",USA,1470412.0,190258.0,3.83
+/film/the-upside-of-anger/,The Upside of Anger,2005.0,118.0,Mike Binder,"Drama, Comedy","USA, Germany",6119.0,729.0,3.21
+/film/a-fantastic-fear-of-everything/,A Fantastic Fear of Everything,2012.0,100.0,Crispian Mills,"Thriller, Horror, Comedy",UK,10048.0,1556.0,3.07
+/film/agatha/,Agatha,1979.0,99.0,Michael Apted,"Mystery, Drama, Thriller","UK, USA",2049.0,395.0,3.01
+/film/armadillo/,Armadillo,2010.0,105.0,Janus Metz,"War, Documentary","Denmark, Sweden, Afghanistan",4319.0,382.0,3.72
+/film/bedknobs-and-broomsticks/,Bedknobs and Broomsticks,1971.0,117.0,Robert Stevenson,"Family, Animation, Fantasy",USA,43999.0,6781.0,3.53
+/film/borsalino/,Borsalino,1970.0,125.0,Jacques Deray,"Comedy, Crime, Drama","France, Italy",7632.0,1101.0,3.51
+/film/doom/,Doom,2005.0,105.0,Andrzej Bartkowiak,"Science Fiction, Horror, Action","Czechia, Germany, UK, USA",79995.0,10976.0,2.1
+/film/gnomeo-juliet/,Gnomeo & Juliet,2011.0,84.0,Kelly Asbury,"Animation, Family","UK, USA, Canada",280172.0,52060.0,3.02
+/film/its-all-about-love/,It's All About Love,2003.0,104.0,Thomas Vinterberg,"Drama, Romance, Thriller, Science Fiction","Denmark, Germany, Japan, Netherlands, Sweden, France, Italy, UK, USA",2979.0,474.0,2.64
+/film/keeping-mum/,Keeping Mum,2005.0,103.0,Niall Johnson,Comedy,"UK, USA",12850.0,1713.0,3.32
+/film/monte-carlo/,Monte Carlo,2011.0,109.0,Thomas Bezucha,"Adventure, Comedy, Romance",USA,310298.0,60130.0,3.41
+/film/pan/,Pan,1995.0,115.0,Henning Carlsen,Drama,"Denmark, Norway",,,
+/film/race-the-sun/,Race the Sun,1996.0,100.0,Charles T. Kanganis,"Drama, Comedy, Adventure",USA,1213.0,217.0,2.98
+/film/the-cottage/,The Cottage,2008.0,92.0,Paul Andrew Williams,"Comedy, Horror, Thriller, Crime",UK,5578.0,995.0,3.11
+/film/world-war-z/,World War Z,2013.0,116.0,Marc Forster,"Action, Science Fiction, Horror",USA,1190642.0,114900.0,3.24
+/film/young-adam/,Young Adam,2003.0,93.0,David Mackenzie,"Romance, Crime, Drama, Thriller","UK, France",6514.0,1117.0,3.03
+/film/30000-leagues-under-the-sea/,"30,000 Leagues Under The Sea",2007.0,90.0,Gabriel Bologna,"Science Fiction, Adventure, Action",USA,329.0,74.0,2.53
+/film/body-count/,Body Count,1998.0,85.0,Robert Patton-Spruill,"Thriller, Action",USA,461.0,67.0,3.0
+/film/casanova/,Casanova,2005.0,112.0,Lasse Hallström,"Drama, Adventure, Romance, Comedy",USA,28616.0,4871.0,3.14
+/film/catch-a-fire/,Catch a Fire,2006.0,101.0,Phillip Noyce,"Thriller, Drama, Action","France, UK, USA, South Africa, Eswatini, Mozambique",1537.0,135.0,3.24
+/film/constantine/,Constantine,2005.0,121.0,Francis Lawrence,"Action, Horror, Fantasy","Germany, USA",514914.0,81267.0,3.48
+/film/hopscotch/,Hopscotch,1980.0,104.0,Ronald Neame,"Comedy, Adventure",USA,9870.0,2483.0,3.56
+/film/nosferatu-the-vampyre/,Nosferatu the Vampyre,1979.0,107.0,Werner Herzog,"Drama, Horror","Germany, France",171412.0,46791.0,3.81
+/film/the-killing-fields/,The Killing Fields,1984.0,142.0,Roland Joffé,"War, History, Drama",UK,41283.0,5772.0,3.95
+/film/kelly/,Kelly,1981.0,94.0,Christopher Chapman,"Adventure, Drama, Family",Canada,,,
+/film/kites-2008/,Kites,2008.0,,Beata Dzianowicz,Documentary,Poland,,,
+/film/mahogany/,Mahogany,1975.0,109.0,Berry Gordy,"Romance, Drama",USA,3260.0,1160.0,3.21
+/film/mall-girls/,Mall Girls,2009.0,77.0,Kasia Rosłaniec,Drama,Poland,13118.0,1713.0,3.2
+/film/mondkalb/,Mondkalb,2008.0,102.0,Sylke Enders,Drama,Germany,,,
+/film/muthu/,Muthu,1995.0,165.0,K. S. Ravikumar,"Action, Comedy, Drama",India,5182.0,394.0,3.56
+/film/nobody-loves-me/,Nobody Loves Me,1994.0,104.0,Doris Dörrie,"Comedy, Family, Drama",Germany,1093.0,149.0,3.7
+/film/policeman-and-me/,Policeman and Me,2017.0,124.0,Ryuichi Hiroki,Comedy,Japan,489.0,62.0,2.92
+/film/recycle/,Recycle,2008.0,78.0,Mahmoud al Massad,Documentary,,,,
+/film/remi/,Rémi,2001.0,24.0,Melvil Poupaud,,,,,
+/film/split/,Split,1989.0,105.0,Chris Shaw,"Drama, Science Fiction",USA,622.0,233.0,3.44
+/film/sugar-rush/,Sugar Rush,2019.0,120.0,Kayode Kasum,"Drama, Comedy",Nigeria,262.0,37.0,3.29
+/film/taxi/,Taxi,1996.0,110.0,Carlos Saura,"Drama, Romance, Crime",Spain,635.0,117.0,3.3
+/film/the-3-little-pigs-the-movie/,The 3 Little Pigs: The Movie,1996.0,70.0,"Jules Alain de Test, Eric Bayle","Family, Animation",,,,
+/film/the-bounty/,The Bounty,1984.0,132.0,Roger Donaldson,"Drama, History, Action","UK, USA",20124.0,3086.0,3.55
+/film/the-dark-side-of-the-moon/,The Dark Side of the Moon,1990.0,91.0,D.J. Webster,"Science Fiction, Action, Thriller, Horror",USA,2280.0,656.0,2.63
+/film/the-last-train/,The Last Train,2003.0,82.0,Aleksei German Jr.,"Drama, War",Russia,,,
+/film/the-snapper/,The Snapper,1993.0,95.0,Stephen Frears,"Drama, Comedy","UK, Ireland",5620.0,998.0,3.58
+/film/tug/,Tug,2013.0,81.0,Abram Makowka,"Romance, Comedy",USA,,,
+/film/villain/,Villain,1971.0,98.0,Michael Tuchner,"Drama, Crime, Thriller",UK,2295.0,595.0,3.33
+/film/what-i-have-written/,What I Have Written,1996.0,102.0,John Hughes,"Drama, Mystery, Romance",Australia,,,
+/film/what-nobody-can-see/,What Nobody Can See,2017.0,92.0,Staņislavs Tokalovs,"Science Fiction, Mystery, Romance, Drama",Latvia,,,
+/film/young-winston/,Young Winston,1972.0,149.0,Richard Attenborough,"Adventure, War, Action, Drama",UK,1455.0,244.0,3.23
+/film/all-hell-let-loose/,All Hell Let Loose,2002.0,89.0,Susan Taslimi,Drama,Sweden,,,
+/film/aram/,Aram,2002.0,90.0,Robert Kechichian,"Drama, Thriller, Crime",France,,,
+/film/boom/,Boom,2003.0,100.0,Kaizad Gustad,"Drama, Action, Thriller",India,312.0,81.0,2.7
+/film/breach/,Breach,2007.0,110.0,Billy Ray,"Thriller, History, Drama, Crime",USA,13743.0,1537.0,3.38
+/film/brotherhood-2016/,Brotherhood,2016.0,104.0,Noel Clarke,"Drama, Crime",UK,2910.0,311.0,2.75
+/film/camilla/,Camilla,1994.0,95.0,Deepa Mehta,"Drama, Family, Adventure, Comedy","Canada, UK",247.0,25.0,3.22
+/film/city-of-joy/,City of Joy,1992.0,132.0,Roland Joffé,Drama,"France, UK",2816.0,266.0,3.28
+/film/cobra-mission/,Cobra Mission,1986.0,90.0,Fabrizio De Angelis,"Action, War, Adventure","Italy, Germany",325.0,78.0,3.11
+/film/collector/,Collector,2011.0,139.0,Anil C. Menon,"Crime, Thriller",India,,,
+/film/computer-hearts/,Computer Hearts,2014.0,38.0,Louise Weard,Horror,Canada,1076.0,693.0,3.28
+/film/control-2007/,Control,2007.0,122.0,Anton Corbijn,Drama,"UK, Japan",106693.0,21067.0,3.93
+/film/critical-mass/,Critical Mass,2001.0,95.0,Fred Olen Ray,"Thriller, Action",USA,,,
+/film/daerah-terlarang/,Daerah Terlarang,2016.0,80.0,George Hutabarat,"Horror, Comedy",Indonesia,,,
+/film/edie/,Edie,2017.0,102.0,Simon Hunter,Drama,UK,1830.0,370.0,3.18
+/film/equinox/,Equinox,1970.0,82.0,Jack Woods,"Horror, Adventure",USA,6547.0,2246.0,2.81
+/film/extinction/,Extinction,2018.0,96.0,Ben Young,"Science Fiction, Action, Drama, Thriller",USA,42080.0,6778.0,2.46
+/film/fallen-angels-2002/,Fallen Angels,2002.0,97.0,Ian David Díaz,"Horror, Thriller","Canada, UK",,,
+/film/gemini/,Gemini,1999.0,84.0,Shinya Tsukamoto,"Fantasy, Drama, Horror",Japan,8366.0,1937.0,3.68
+/film/gigantic/,Gigantic,2008.0,99.0,Matt Aselton,"Comedy, Romance",USA,5481.0,1523.0,2.6
+/film/godin/,Godin,2011.0,75.0,Simon Beaulieu,,Canada,,,
+/film/h/,H,2002.0,106.0,Lee Jong-hyeok,"Thriller, Mystery, Drama",South Korea,1178.0,154.0,3.14
+/film/hard/,Hard,1998.0,102.0,John Huckert,"Thriller, Crime, Horror",USA,561.0,240.0,3.43
+/film/the-enchantment-of-the-blue-sailors/,The Enchantment of the Blue Sailors,1975.0,50.0,"Ulrike Ottinger, Tabea Blumenschein",Drama,Germany,355.0,108.0,3.39
+/film/the-source/,The Source,1999.0,88.0,Chuck Workman,"Documentary, History",USA,553.0,111.0,3.46
+/film/breaker-morant/,Breaker Morant,1980.0,107.0,Bruce Beresford,"War, Drama, History",Australia,10631.0,2461.0,3.97
+/film/shadowlands/,Shadowlands,1993.0,131.0,Richard Attenborough,"Romance, Drama",UK,8246.0,1215.0,3.7
+/film/frogs/,Frogs,1972.0,90.0,George McCowan,Horror,USA,14002.0,5367.0,2.43
+/film/high-fidelity/,High Fidelity,2000.0,113.0,Stephen Frears,"Drama, Music, Comedy, Romance","UK, USA",300961.0,80582.0,3.59
+/film/leroy/,Leroy,2007.0,89.0,Armin Völckers,"Comedy, Drama",Germany,300.0,31.0,3.26
+/film/my-father-my-mother-my-brothers-and-my-sisters/,"My Father, My Mother, My Brothers and My Sisters",1999.0,90.0,Charlotte de Turckheim,"Family, Comedy",France,,,
+/film/pushing-tin/,Pushing Tin,1999.0,124.0,Mike Newell,"Comedy, Drama","Germany, USA",12297.0,1174.0,2.86
+/film/sorcerer/,Sorcerer,1977.0,122.0,William Friedkin,"Thriller, Action, Adventure",USA,178046.0,64092.0,4.27
+/film/stormbreaker/,Stormbreaker,2006.0,93.0,Geoffrey Sax,"Family, Adventure, Action","Germany, UK, USA",18662.0,2222.0,2.3
+/film/the-general-1998/,The General,1998.0,124.0,John Boorman,"Drama, Crime","Ireland, UK",4475.0,525.0,3.63
+/film/altered/,Altered,2006.0,88.0,Eduardo Sánchez,"Thriller, Horror, Science Fiction",USA,4932.0,943.0,2.91
+/film/black-knight/,Black Knight,2001.0,95.0,Gil Junger,"Comedy, Adventure, Fantasy","USA, Switzerland",34257.0,4254.0,2.5
+/film/burning-beds/,Burning Beds,1988.0,83.0,Pia Frankenberg,"Comedy, Romance, Drama",Germany,297.0,64.0,3.4
+/film/drop-dead-fred/,Drop Dead Fred,1991.0,99.0,Ate de Jong,"Comedy, Drama, Fantasy, Family","UK, USA",48314.0,10387.0,3.12
+/film/eraser/,Eraser,1996.0,115.0,Chuck Russell,"Mystery, Thriller, Action","Canada, USA",47455.0,5586.0,2.93
+/film/gg-19-deutschland-in-19-artikeln/,GG 19 – Deutschland in 19 Artikeln,2007.0,149.0,Harald Siebler,"Documentary, Drama",Germany,,,
+/film/harry-and-tonto/,Harry and Tonto,1974.0,115.0,Paul Mazursky,"Adventure, Drama, Comedy",USA,4642.0,1050.0,3.7
+/film/ichi/,ICHI,2008.0,120.0,Fumihiko Sori,"Action, Adventure, Drama, History",Japan,1527.0,229.0,3.25
+/film/lady-jane/,Lady Jane,1986.0,142.0,Trevor Nunn,"History, Drama, Romance",UK,4226.0,895.0,3.47
+/film/lies/,Lies,1999.0,95.0,Jang Sun-woo,"Drama, Romance",South Korea,1457.0,345.0,3.12
+/film/marathon/,Marathon,2005.0,117.0,Chung Yoon-chul,Drama,South Korea,2207.0,162.0,3.61
+/film/new-york-new-york/,"New York, New York",1977.0,163.0,Martin Scorsese,"Drama, Music, Romance",USA,41984.0,12019.0,3.41
+/film/rachel-getting-married/,Rachel Getting Married,2008.0,113.0,Jonathan Demme,Drama,USA,76746.0,20687.0,3.56
+/film/sex-hopp-och-karlek/,Sex hopp och kärlek,2005.0,93.0,Lisa Ohlin,Drama,Sweden,,,
+/film/the-yes-men-fix-the-world/,The Yes Men Fix the World,2009.0,87.0,"Andy Bichlbaum, Mike Bonanno, Kurt Engfehr",Documentary,"France, USA",1557.0,165.0,3.61
+/film/trigger/,Trigger,2006.0,96.0,Gunnar Vikene,Family,Norway,,,
+/film/arnold/,Arnold,1973.0,94.0,Georg Fenady,"Mystery, Thriller, Comedy, Horror",USA,1250.0,470.0,3.21
+/film/cinema-in-sudan-conversations-with-gadalla-gubara/,Cinema in Sudan: Conversations with Gadalla Gubara,2008.0,52.0,Frederique Cifuentes,Documentary,"Sudan, UK",,,
+/film/clement/,Clement,2001.0,139.0,Emmanuelle Bercot,"Drama, Romance",France,200.0,31.0,3.3
+/film/distance/,Distance,2001.0,132.0,Hirokazu Kore-eda,Drama,Japan,5380.0,1033.0,3.62
+/film/fatal-reunion/,Fatal Reunion,2005.0,96.0,George Erschbamer,"Thriller, TV Movie","Canada, USA",,,
+/film/happy-camper/,Happy Camper,2004.0,100.0,"Guy A. Lepage, André Ducharme","Crime, Comedy",Canada,499.0,41.0,2.92
+/film/myra-breckinridge/,Myra Breckinridge,1970.0,94.0,Michael Sarne,Comedy,USA,2890.0,1100.0,2.81
+/film/one-night/,One Night,2012.0,104.0,Lucas Belvaux,Drama,"Belgium, France",959.0,123.0,3.19
+/film/pousse-mais-pousse-egal/,"Pousse, mais pousse égal",1975.0,89.0,Denis Héroux,Comedy,Canada,,,
+/film/rapunzel-or-the-magic-of-tears/,"Rapunzel, or The Magic of Tears",1988.0,84.0,Ursula Schmenger,"Fantasy, Family, TV Movie","East Germany, Germany",,,
+/film/remember-me/,Remember Me,2010.0,113.0,Allen Coulter,"Romance, Drama",USA,306447.0,69879.0,3.23
+/film/rv/,RV,2006.0,99.0,Barry Sonnenfeld,"Comedy, Family, Adventure","Germany, UK, USA",93089.0,10030.0,2.72
+/film/see-no-evil/,See No Evil,1971.0,89.0,Richard Fleischer,"Thriller, Horror",UK,8621.0,2023.0,3.42
+/film/surf-ninjas/,Surf Ninjas,1993.0,87.0,Neal Israel,"Adventure, Action, Comedy, Family","USA, Thailand",8476.0,1993.0,2.61
+/film/tears-of-steel/,Tears of Steel,2012.0,12.0,Ian Hubert,"Science Fiction, Animation",Netherlands,675.0,130.0,3.05
+/film/the-dark-crystal/,The Dark Crystal,1982.0,93.0,"Jim Henson, Frank Oz","Fantasy, Adventure, Family","UK, USA",152144.0,39084.0,3.75
+/film/the-lord-of-the-rings-the-return-of-the-king/,The Lord of the Rings: The Return of the King,2003.0,201.0,Peter Jackson,"Action, Fantasy, Adventure","New Zealand, USA",2634357.0,353022.0,4.56
+/film/vaclav/,Vaclav,2007.0,100.0,Jiří Vejdělek,"Drama, Comedy",Czechia,,,
+/film/alpha-dog/,Alpha Dog,2006.0,122.0,Nick Cassavetes,"Thriller, Drama, Crime","Germany, UK, USA",46803.0,4906.0,3.38
+/film/american-gothic/,American Gothic,1987.0,90.0,John Hough,Horror,"Canada, UK",7541.0,2074.0,2.99
+/film/before-the-rain/,Before the Rain,1994.0,113.0,Milcho Manchevski,"Drama, War","UK, North Macedonia, France",9439.0,1456.0,3.85
+/film/celeste/,Céleste,1981.0,107.0,Percy Adlon,Drama,Germany,,,
+/film/fashion/,Fashion,2008.0,167.0,Madhur Bhandarkar,"Drama, Romance",India,5881.0,751.0,3.12
+/film/ghostbusters/,Ghostbusters,1984.0,105.0,Ivan Reitman,"Comedy, Fantasy",USA,1059437.0,101733.0,3.74
+/film/in-search-of-memory/,In Search of Memory,2008.0,95.0,Petra Seeger,Documentary,,,,
+/film/liza/,Liza,1972.0,100.0,Marco Ferreri,"Drama, Romance, Comedy","France, Italy",1628.0,282.0,3.15
+/film/manic/,Manic,2001.0,102.0,Jordan Melamed,Drama,USA,63745.0,22040.0,4.0
+/film/operation-thunderbolt/,Operation Thunderbolt,1977.0,124.0,Menahem Golan,"Thriller, Drama, Action",Israel,577.0,89.0,3.29
+/film/overlord/,Overlord,1975.0,83.0,Stuart Cooper,"Drama, History, War",UK,4506.0,979.0,3.6
+/film/parenthood/,Parenthood,1989.0,124.0,Ron Howard,"Drama, Comedy",USA,55412.0,9576.0,3.45
+/film/riddick/,Riddick,2013.0,119.0,David Twohy,"Thriller, Action, Science Fiction","USA, Canada",84562.0,7560.0,2.86
+/film/serafino/,Serafino,1968.0,96.0,Pietro Germi,Comedy,"France, Italy",465.0,31.0,3.22
+/film/shanghai-surprise/,Shanghai Surprise,1986.0,97.0,Jim Goddard,"Crime, Romance, Adventure, Comedy",UK,2601.0,497.0,1.95
+/film/slam/,Slam,1998.0,104.0,Marc Levin,Drama,USA,1432.0,317.0,3.7
