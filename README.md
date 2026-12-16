@@ -41,14 +41,3 @@ After enriching `712` Letterboxd films with **`234` verified Metacritic matches*
 | 5 | **SVR (RBF)** | `0.3005` | `0.4329` | `0.3319` |
 | 6 | **Neural Network (MLP)** | `0.3328` | `0.4571` | `0.2551` |
 
-## Repository Structure
-
-```text
-├── data/
-│   ├── letterboxd_raw.csv         # Raw scraped Letterboxd records (1,200 rows)
-│   ├── letterboxd_clean.csv       # Cleaned & engineered Letterboxd dataset (712 rows)
-│   ├── metacritic_raw.csv         # Raw Playwright Metacritic scrape output
-│   └── letterboxd_enriched.csv    # Merged & feature-engineered dataset (712 rows)
-├── notebooks/
-│   └── Letterboxd_ML_Pipeline.ipynb
-└── README.md
