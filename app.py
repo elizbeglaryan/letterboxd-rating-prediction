@@ -1,6 +1,6 @@
-import joblib
 import numpy as np
 import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
 import streamlit as st
 
 st.set_page_config(
@@ -9,18 +9,105 @@ st.set_page_config(
     layout="wide",
 )
 
+TOP_10_GENRES = [
+    "Drama",
+    "Comedy",
+    "Thriller",
+    "Action",
+    "Adventure",
+    "Romance",
+    "Crime",
+    "Science Fiction",
+    "Horror",
+    "Mystery",
+]
+
+FEATURE_COLS = [
+    "runtime_mins",
+    "review_to_rating_ratio",
+    "film_age",
+    "log_rating_count",
+    "country_count",
+    "is_english_country",
+    "genre_count",
+    "has_metacritic",
+    "metascore_5",
+    "user_score_5",
+    "critic_user_gap",
+] + [f"genre_{g.replace(' ', '_')}" for g in TOP_10_GENRES]
+
 
 @st.cache_resource
-def load_assets():
-  bundle = joblib.load("letterboxd_rf_bundle.joblib")
-  df = pd.read_csv("letterboxd_enriched.csv")
-  return bundle, df
+def load_and_train():
+  df = pd.read_csv("letterboxd_enriched.csv").copy()
+
+  # Ensure engineered features exist cleanly
+  if "review_to_rating_ratio" not in df.columns:
+    df["review_to_rating_ratio"] = df["review_count"] / df[
+        "rating_count"
+    ].clip(lower=1)
+  if "film_age" not in df.columns:
+    df["film_age"] = 2026 - df["year"]
+  if "log_rating_count" not in df.columns:
+    df["log_rating_count"] = np.log1p(df["rating_count"])
+  if "country_count" not in df.columns:
+    df["country_count"] = (
+        df["countries"]
+        .fillna("")
+        .apply(lambda x: len([c for c in str(x).split(",") if c.strip()]))
+    )
+  if "is_english_country" not in df.columns:
+    eng = {"USA", "UK", "Canada", "Australia", "New Zealand"}
+    df["is_english_country"] = (
+        df["countries"]
+        .fillna("")
+        .apply(lambda x: int(any(c.strip() in eng for c in str(x).split(","))))
+    )
+  if "genre_count" not in df.columns:
+    df["genre_count"] = (
+        df["genres"]
+        .fillna("")
+        .apply(lambda x: len([g for g in str(x).split(",") if g.strip()]))
+    )
+
+  med_meta_5 = (
+      df.loc[df["has_metacritic"] == 1, "metascore_5"].median()
+      if "metascore_5" in df.columns
+      else 3.5
+  )
+  med_user_5 = (
+      df.loc[df["has_metacritic"] == 1, "user_score_5"].median()
+      if "user_score_5" in df.columns
+      else 3.65
+  )
+
+  df["metascore_5"] = df["metascore_5"].fillna(med_meta_5)
+  df["user_score_5"] = df["user_score_5"].fillna(med_user_5)
+  if "critic_user_gap" not in df.columns:
+    df["critic_user_gap"] = df["metascore_5"] - df["user_score_5"]
+
+  for g in TOP_10_GENRES:
+    col = f"genre_{g.replace(' ', '_')}"
+    if col not in df.columns:
+      df[col] = (
+          df["genres"].fillna("").apply(lambda x: int(g in str(x))).astype(int)
+      )
+
+  X = df[FEATURE_COLS].fillna(0)
+  y = df["average_rating"]
+
+  model = RandomForestRegressor(
+      n_estimators=300,
+      max_depth=12,
+      min_samples_leaf=2,
+      random_state=42,
+      n_jobs=-1,
+  )
+  model.fit(X, y)
+  return model, df, med_meta_5 * 20.0, med_user_5 * 2.0
 
 
-bundle, df_enriched = load_assets()
-model = bundle["model"]
-feature_cols = bundle["feature_cols"]
-top_10_genres = bundle["top_10_genres"]
+model, df_enriched, med_metascore, med_user_score = load_and_train()
 
 st.title("🎬 Letterboxd Film Rating Prediction & Cross-Platform Analysis")
 st.markdown(
@@ -56,7 +143,7 @@ with tab1:
   with col2:
     selected_genres = st.multiselect(
         "Genres",
-        options=top_10_genres,
+        options=TOP_10_GENRES,
         default=["Drama", "Thriller"],
     )
     has_mc = st.checkbox("Include Metacritic Scores", value=True)
@@ -66,8 +153,8 @@ with tab1:
           "Metacritic User Score (0.0–10.0)", 0.0, 10.0, 7.6, step=0.1
       )
     else:
-      metascore = bundle["median_metascore"]
-      user_score = bundle["median_user_score"]
+      metascore = med_metascore
+      user_score = med_user_score
 
   metascore_5 = metascore / 20.0
   user_score_5 = user_score / 2.0
@@ -84,10 +171,10 @@ with tab1:
       "user_score_5": user_score_5,
       "critic_user_gap": metascore_5 - user_score_5,
   }
-  for g in top_10_genres:
+  for g in TOP_10_GENRES:
     row[f"genre_{g.replace(' ', '_')}"] = 1 if g in selected_genres else 0
 
-  input_df = pd.DataFrame([row])[feature_cols]
+  input_df = pd.DataFrame([row])[FEATURE_COLS]
   pred_rating = model.predict(input_df)[0]
 
   st.divider()
@@ -149,7 +236,7 @@ with tab2:
           "Test R²": 0.2551,
       },
   ])
-  st.dataframe(benchmark_df, use_container_width=True, hide_index=True)
+  st.dataframe(benchmark_df, width="stretch", hide_index=True)
   st.info(
       "**Key Takeaway:** On the Metacritic-matched test subset (`n = 32`), "
       "Random Forest achieves **Test R² = 0.5563**, while `MLPRegressor` underperforms "
@@ -158,7 +245,7 @@ with tab2:
 
   st.subheader("Top 10 Random Forest Feature Importances")
   imp_series = (
-      pd.Series(model.feature_importances_, index=feature_cols)
+      pd.Series(model.feature_importances_, index=FEATURE_COLS)
       .sort_values(ascending=False)
       .head(10)
   )
@@ -180,17 +267,19 @@ with tab3:
     filtered = filtered[mask]
 
   display_cols = [
-      "title",
-      "year",
-      "directors",
-      "genres",
-      "runtime_mins",
-      "rating_count",
-      "average_rating",
-      "metascore_5",
-      "user_score_5",
-      "critic_user_gap",
+      c
+      for c in [
+          "title",
+          "year",
+          "directors",
+          "genres",
+          "runtime_mins",
+          "rating_count",
+          "average_rating",
+          "metascore_5",
+          "user_score_5",
+          "critic_user_gap",
+      ]
+      if c in filtered.columns
   ]
-  st.dataframe(
-      filtered[display_cols], use_container_width=True, hide_index=True
-  )
+  st.dataframe(filtered[display_cols], width="stretch", hide_index=True)
