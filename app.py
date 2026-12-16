@@ -12,8 +12,8 @@ st.set_page_config(
 
 @st.cache_resource
 def load_assets():
-  bundle = joblib.load("data/letterboxd_rf_bundle.joblib")
-  df = pd.read_csv("data/letterboxd_enriched.csv")
+  bundle = joblib.load("letterboxd_rf_bundle.joblib")
+  df = pd.read_csv("letterboxd_enriched.csv")
   return bundle, df
 
 
