@@ -57,3 +57,9 @@ We split the dataset deterministically (`random_state=42`: `498` train, `107` va
 To turn our model from a static notebook into an interactive tool for live demonstrations and defense Q&A:
 * **Inside the Notebook:** An `ipywidgets` **"What If..." simulator** (`predict_hypothetical_movie`) lets anyone tweak runtime, release year, expected ratings/reviews, co-production count, English-speaking origin, and genres to observe real-time prediction shifts.
 * **Standalone Web App (`web/app.py`):** We exported the best cross-validated Random Forest estimator and all required inference metadata (`feature_cols`, `top_10_genres`, `median_metascore`, `median_user_score`) into `web/letterboxd_rf_bundle.joblib`, and built a **Streamlit** web interface so users can test real or hypothetical films—with optional Metacritic critic/user scores—directly in their browser.
+
+## 🌐 Live Demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://letterboxd-rating-prediction.streamlit.app)
+
+Try the deployed web app here: **[https://letterboxd-rating-prediction.streamlit.app](https://letterboxd-rating-prediction.streamlit.app)**
