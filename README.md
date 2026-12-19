@@ -1,4 +1,4 @@
-**Filmytics**
+# Filmytics
 # Letterboxd Film Rating Prediction & Cross-Platform Reception Analysis
 
 An end-to-end machine learning, data engineering, and web deployment project built on real-world film metadata scraped without official APIs. It combines **Wikidata SPARQL** queries, static **JSON-LD + BeautifulSoup** scraping from Letterboxd, and headless browser automation via **Playwright** on Metacritic to predict Letterboxd community ratings (`average_rating`, `0.5–5.0` scale), segment films into behavioral archetypes, compare cinephile versus critic/mainstream reception, and serve live predictions through an interactive **Streamlit** web application.
