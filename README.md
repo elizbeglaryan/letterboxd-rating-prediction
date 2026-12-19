@@ -3,7 +3,7 @@
 An end-to-end machine learning, data engineering, and web deployment project built on real-world film metadata scraped without official APIs. It combines **Wikidata SPARQL** queries, static **JSON-LD + BeautifulSoup** scraping from Letterboxd, and headless browser automation via **Playwright** on Metacritic to predict Letterboxd community ratings (`average_rating`, `0.5–5.0` scale), segment films into behavioral archetypes, compare cinephile versus critic/mainstream reception, and serve live predictions through an interactive **Streamlit** web application.
 
 **Authors:** Eliz Beglaryan & Karmen Asatryan  
-**Supervisors:** Varazdat Avetisyan, Varujan Baghdasaryan  
+**Supervisors:** Varazdat Avetisyan, Varuzhan Baghdasaryan  
 **Course:** Machine Learning, French University in Armenia (UFAR), 2026–2027  
 **Repository:** [github.com/elizbeglaryan/letterboxd-rating-prediction](https://github.com/elizbeglaryan/letterboxd-rating-prediction)  
 **Data Collected:** December 2026  
