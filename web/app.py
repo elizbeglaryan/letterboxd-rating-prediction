@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
@@ -36,10 +38,12 @@ FEATURE_COLS = [
     "critic_user_gap",
 ] + [f"genre_{g.replace(' ', '_')}" for g in TOP_10_GENRES]
 
+DATA_PATH = Path(__file__).parent.parent / "data" / "letterboxd_enriched.csv"
+
 
 @st.cache_resource
 def load_and_train():
-  df = pd.read_csv("letterboxd_enriched.csv").copy()
+  df = pd.read_csv(DATA_PATH).copy()
 
   # Ensure engineered features exist cleanly
   if "review_to_rating_ratio" not in df.columns:
@@ -111,8 +115,8 @@ model, df_enriched, med_metascore, med_user_score = load_and_train()
 
 st.title("🎬 Letterboxd Film Rating Prediction & Cross-Platform Analysis")
 st.markdown(
-    "Predicting Letterboxd community scores (`0.5–5.0`) using an enriched **712-film** "
-    "dataset unified from **Letterboxd** and **Metacritic**."
+    "Predicting Letterboxd community scores (`0.5–5.0`) using an enriched"
+    " **712-film** dataset unified from **Letterboxd** and **Metacritic**."
 )
 
 tab1, tab2, tab3 = st.tabs([
@@ -239,8 +243,8 @@ with tab2:
   st.dataframe(benchmark_df, width="stretch", hide_index=True)
   st.info(
       "**Key Takeaway:** On the Metacritic-matched test subset (`n = 32`), "
-      "Random Forest achieves **Test R² = 0.5563**, while `MLPRegressor` underperforms "
-      "on small tabular data (`n = 712`) due to overfitting."
+      "Random Forest achieves **Test R² = 0.5563**, while `MLPRegressor`"
+      " underperforms on small tabular data (`n = 712`) due to overfitting."
   )
 
   st.subheader("Top 10 Random Forest Feature Importances")
